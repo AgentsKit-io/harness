@@ -2,8 +2,9 @@
 # _headers is written by scripts/cloudflare-headers.mjs from scripts/cloudflare-headers.config.mjs.
 # Deploy: pnpm cf:deploy   (needs CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID)
 name = "ak-harness"
+preview_urls = false
 compatibility_date = "2026-10-01"
-workers_dev = true
+workers_dev = false
 
 [assets]
 directory = "apps/docs/out"
