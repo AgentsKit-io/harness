@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentHash": "05cdbda6f8b33e3b5f4aa67c8b47c6806ab13bd52799c36645bc4b73c265745b",
+  "contentHash": "dac584109762f0f780ca5cc745e44e90a11d564d6cb223db570c1a4f39480c27",
   "contentHashAlgo": "sha256-semantic-v1",
-  "generatedAt": "2026-12-15T18:13:32.693Z",
+  "generatedAt": "2026-12-15T19:02:14.327Z",
   "project": {
     "name": "AgentsKit Harness",
     "root": "."
@@ -352,6 +352,18 @@
         "project"
       ],
       "contentHash": "c9a29acb83b34b68b3a9ba41145c20f4f43578e859ff9787afbf8e32a72394a0"
+    },
+    {
+      "id": "document:changelog.d/270.md",
+      "type": "document",
+      "title": "270.md",
+      "path": "changelog.d/270.md",
+      "description": "fix(ci): retry the gitleaks binary download so a transient 504 no longer turns main red",
+      "tags": [
+        "document",
+        "project"
+      ],
+      "contentHash": "9acbaba2a53adac2c48609f66ff41a626f8ae38cfa130d7e1420dabe8af32892"
     },
     {
       "id": "document:changelog.d/286.md",
@@ -2453,7 +2465,7 @@
         "mjs",
         "scripts"
       ],
-      "contentHash": "fa6c6e745c49176ae983c070694afbdfc9432cfb7433d23e0f160501fd9fdefe"
+      "contentHash": "127057908d2225fad74a8fe59710afe5d06d95f72895dfe3a061a98fe0dd34b9"
     },
     {
       "id": "module:scripts/verify-repository-docs.mjs",
@@ -10792,8 +10804,8 @@
     }
   },
   "inputs": {
-    "hash": "d1ad3380af73f831010b33361900ed52071d903e8d962e0f40c8e66781e7bad9",
-    "fileCount": 667,
+    "hash": "94ef44543d2b8921aff812c5e9bbecc82b614182903880776fd95154f5b37573",
+    "fileCount": 668,
     "projectionVersion": 2
   },
   "retrieval": {
@@ -10815,9 +10827,9 @@
   "projection": {
     "type": "retrieval-index",
     "schemaVersion": 1,
-    "contentHash": "716eb7378b6fb3bc56ca5183f7c78655044a67480e1839146be26e53f7e8dcdb",
+    "contentHash": "f48cb57b9f1f308c0484e15039bb65922783543c100d9a12dce2c95f0d7a5179",
     "contentHashAlgo": "sha256-semantic-v1",
-    "snapshotHash": "49974990ab4d3335dd9fbde4938a1f25ad01046bb6891b2e2e17c0d893608bfa",
+    "snapshotHash": "9591a792cd6c1d3a9a2c68e903e8e969c4d2215fb1aacccc9e78d6b1c8a22c5e",
     "overlayHash": "f99666ff9119084dd25c2974ae64eb6935ec2aa785ff5ad478fb9d541f7a5e94",
     "configurationHash": "9d991c87366c55866fb598cfa41b6312c6be8636b05097dbf856448e5315df19",
     "lexiconVersion": 1,
@@ -10837,7 +10849,7 @@
     },
     "lexical": {
       "version": 1,
-      "documentCount": 654,
+      "documentCount": 655,
       "fieldNames": [
         "aliases",
         "body",
@@ -10848,13 +10860,13 @@
         "title"
       ],
       "averageFieldLength": {
-        "aliases": 3.0932721712538225,
-        "body": 48.00152905198777,
-        "headings": 3.90519877675841,
-        "path": 6.025993883792049,
-        "summary": 3.314984709480122,
-        "symbols": 12.882262996941895,
-        "title": 4
+        "aliases": 3.0916030534351147,
+        "body": 47.966412213740455,
+        "headings": 3.899236641221374,
+        "path": 6.022900763358779,
+        "summary": 3.3282442748091605,
+        "symbols": 12.86259541984733,
+        "title": 3.996946564885496
       }
     },
     "entries": [
@@ -13874,6 +13886,45 @@
           "outbound": []
         },
         "contentHash": "c9a29acb83b34b68b3a9ba41145c20f4f43578e859ff9787afbf8e32a72394a0",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:changelog.d/270.md",
+        "kind": "document",
+        "path": "changelog.d/270.md",
+        "title": "270.md",
+        "summary": "fix(ci): retry the gitleaks binary download so a transient 504 no longer turns main red",
+        "audience": "human",
+        "aliases": [],
+        "tags": [
+          "document",
+          "project"
+        ],
+        "fields": {
+          "title": "270.md",
+          "headings": "",
+          "path": "changelog.d/270.md",
+          "symbols": "",
+          "summary": "fix(ci): retry the gitleaks binary download so a transient 504 no longer turns main red",
+          "body": "fix(ci): retry the gitleaks binary download so a transient 504 no longer turns main red The release workflow gate ( scripts/verify-release-workflow.mjs ) now fails when the download has no retry.",
+          "aliases": "document project"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "mentions",
+              "id": "module:scripts/verify-release-workflow.mjs",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "9acbaba2a53adac2c48609f66ff41a626f8ae38cfa130d7e1420dabe8af32892",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -22630,14 +22681,20 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 1,
+          "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
+            "document:changelog.d/270.md",
             "document:CHANGELOG.md"
           ],
           "areaId": "area:scripts",
           "packageId": "package:@agentskit/harness",
           "inbound": [
+            {
+              "kind": "mentions",
+              "id": "document:changelog.d/270.md",
+              "confidence": "observed"
+            },
             {
               "kind": "mentions",
               "id": "document:CHANGELOG.md",
@@ -22646,7 +22703,7 @@
           ],
           "outbound": []
         },
-        "contentHash": "fa6c6e745c49176ae983c070694afbdfc9432cfb7433d23e0f160501fd9fdefe",
+        "contentHash": "127057908d2225fad74a8fe59710afe5d06d95f72895dfe3a061a98fe0dd34b9",
         "provenance": "observed",
         "confidence": "observed"
       },
