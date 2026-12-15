@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentHash": "141778a141927912aceab11eefbd29e8d357050ceb4bcd3429fbb8e2443bcd12",
+  "contentHash": "4b478397e9f80ae77e07b543b5c5f14c5440d2d41ff85cb6c1de152e0e64622c",
   "contentHashAlgo": "sha256-semantic-v1",
-  "generatedAt": "2026-11-13T05:01:19.548Z",
+  "generatedAt": "2026-12-15T17:28:41.883Z",
   "project": {
     "name": "AgentsKit Harness",
     "root": "."
@@ -412,6 +412,42 @@
         "project"
       ],
       "contentHash": "a095375eb37cce3f119a33d684cb27267d1601d3c065311909e5e6bf9354abaa"
+    },
+    {
+      "id": "document:changelog.d/318.md",
+      "type": "document",
+      "title": "318.md",
+      "path": "changelog.d/318.md",
+      "description": "fix: declare every edit root (src, scripts, test) in doc-bridge config with for-agents handoff docs",
+      "tags": [
+        "document",
+        "project"
+      ],
+      "contentHash": "9c6b7bc2f1b0339be32276eb7230cf99cb3de07609618c76e97f4365aed40b3e"
+    },
+    {
+      "id": "document:changelog.d/321.md",
+      "type": "document",
+      "title": "321.md",
+      "path": "changelog.d/321.md",
+      "description": "chore: declare doc-bridge ownership and agent docs for every remaining edit root",
+      "tags": [
+        "document",
+        "project"
+      ],
+      "contentHash": "ef22766917a9f7b14f6075cce06a80676093366754369de11bb87160651d047e"
+    },
+    {
+      "id": "document:changelog.d/323.md",
+      "type": "document",
+      "title": "323.md",
+      "path": "changelog.d/323.md",
+      "description": "fix: cover the capabilities and docs edit roots in the doc-bridge config",
+      "tags": [
+        "document",
+        "project"
+      ],
+      "contentHash": "24d1fbbb9a962672714c22fcc0e0434853b06ac033effd11be343210a21d865c"
     },
     {
       "id": "document:CHANGELOG.md",
@@ -1135,6 +1171,136 @@
       "contentHash": "ab9b2824d111c1f4c7885059fa73d22c35b4d9053317b6f102fb32d51c5c6fc0"
     },
     {
+      "id": "document:docs/for-agents/packages/harness-benchmarks.md",
+      "type": "document",
+      "title": "harness-benchmarks",
+      "path": "docs/for-agents/packages/harness-benchmarks.md",
+      "description": "benchmarks — Recorded benchmark baselines and eval results.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "5a5fcd1fa8ff55c0c5e5e109e8c7bc05d9888b9fc465fbe0742e57957cba0bea"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-capabilities.md",
+      "type": "document",
+      "title": "harness-capabilities",
+      "path": "docs/for-agents/packages/harness-capabilities.md",
+      "description": "capabilities — Generated public-surface capability manifest.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "618aa40ac2e1e5ba87ef6ccc80786d0f6a0530a62c04a47cb2f0b56c49a9844f"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-compatibility.md",
+      "type": "document",
+      "title": "harness-compatibility",
+      "path": "docs/for-agents/packages/harness-compatibility.md",
+      "description": "compatibility — Compatibility manifest, report and migration/rollback notes.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "4b6731baea254faac5e85ba9fa4ab436f893d6a44b9ca9607cb22e363f62b120"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-core.md",
+      "type": "document",
+      "title": "Harness core",
+      "path": "docs/for-agents/packages/harness-core.md",
+      "description": "src is the @agentskit/harness package: the CLI, the loop, the verification kernel and its adapters.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "7d882bd5f901ca701e5a03c7149e7ebe739c2dbf0bd0d3c8925d7f56ed40251f"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-docs.md",
+      "type": "document",
+      "title": "harness-docs",
+      "path": "docs/for-agents/packages/harness-docs.md",
+      "description": "docs — Repository design docs, ADRs, stability records and the agent handoffs.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "adab89fa301a6b4d7cbae46f6bed26b51951d10f72fdec87e9a31cf31320a676"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-evals.md",
+      "type": "document",
+      "title": "harness-evals",
+      "path": "docs/for-agents/packages/harness-evals.md",
+      "description": "evals — Eval manifest used to score loop behavior.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "ac8a72f5d64cd3540ed3a1e2b6c23a8eea3ad7bfefe35724e98ccd1af632cab9"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-examples.md",
+      "type": "document",
+      "title": "harness-examples",
+      "path": "docs/for-agents/packages/harness-examples.md",
+      "description": "examples — Runnable loop configs and minimum-profile samples.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "cac2daa422300c1b77ded6ddd2586f22a0d29a0dc3d22e79a91f05ef7d6b78da"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-experimental.md",
+      "type": "document",
+      "title": "harness-experimental",
+      "path": "docs/for-agents/packages/harness-experimental.md",
+      "description": "experimental — Experimental cycle, discovery and pilot code kept outside the stable API.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "c93f76b4f504c77e18dfca57c9a3e576ee8c876b6ee0adb1e46ab62f5270fa04"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-release.md",
+      "type": "document",
+      "title": "harness-release",
+      "path": "docs/for-agents/packages/harness-release.md",
+      "description": "release — Release manifest, notes and qualification evidence.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "8fb4d41666f89b6730f846ebdea98e2557c01d34be0c5820a7819e01845ae108"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-scripts.md",
+      "type": "document",
+      "title": "Harness scripts",
+      "path": "docs/for-agents/packages/harness-scripts.md",
+      "description": "scripts holds the repository generators and verifiers that the CI runs; none of it ships in the npm package.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "13f8a9f678dc0c11027fd5a3c2362f8beb3dedcc277b3da9698de887d95d0d7b"
+    },
+    {
       "id": "document:docs/for-agents/packages/harness-site.md",
       "type": "document",
       "title": "Harness documentation site",
@@ -1146,6 +1312,32 @@
         "package"
       ],
       "contentHash": "ee0168ef6e1b96a00252fb6750e8a529ee76543a33bda97982f2d9e249ccedc0"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-skills.md",
+      "type": "document",
+      "title": "harness-skills",
+      "path": "docs/for-agents/packages/harness-skills.md",
+      "description": "skills — Agent skills shipped with the harness (loop skill).",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "327dcd6baf34d2c948403e755dfd925d8b644b028a182d6d4a019d20b9817c11"
+    },
+    {
+      "id": "document:docs/for-agents/packages/harness-tests.md",
+      "type": "document",
+      "title": "Harness tests",
+      "path": "docs/for-agents/packages/harness-tests.md",
+      "description": "test holds the vitest suites of the @agentskit/harness package, with their fixtures and helpers.",
+      "tags": [
+        "document",
+        "agent",
+        "package"
+      ],
+      "contentHash": "02327e054b8f1d88fd2392b39973e100761678cc2648d1946c0aac2a1b00a4bc"
     },
     {
       "id": "document:docs/GETTING-STARTED.md",
@@ -1934,7 +2126,7 @@
         "mjs",
         "scripts"
       ],
-      "contentHash": "fc7b6491c45bcf701f81ea90edfd813b8ee8b87792b261233dc62c54c06cc2cb"
+      "contentHash": "a3f4f9cdc50e36a939e64d19f16d7e1a5280866bdd07a09437a7c1ffae715fdf"
     },
     {
       "id": "module:scripts/lib/frontmatter.mjs",
@@ -10006,6 +10198,287 @@
         "Shared product metadata and public ecosystem references."
       ]
     },
+    "harness-benchmarks": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-benchmarks",
+        "path": "benchmarks"
+      },
+      "startHere": "docs/for-agents/packages/harness-benchmarks.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-benchmarks.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "benchmarks"
+      ],
+      "checks": [
+        "pnpm test"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Recorded benchmark baselines and eval results."
+      ]
+    },
+    "harness-capabilities": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-capabilities",
+        "path": "capabilities"
+      },
+      "startHere": "docs/for-agents/packages/harness-capabilities.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-capabilities.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "capabilities"
+      ],
+      "checks": [
+        "pnpm test:capabilities"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Generated public-surface capability manifest."
+      ]
+    },
+    "harness-compatibility": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-compatibility",
+        "path": "compatibility"
+      },
+      "startHere": "docs/for-agents/packages/harness-compatibility.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-compatibility.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "compatibility"
+      ],
+      "checks": [
+        "pnpm test:compatibility"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Compatibility manifest, report and migration/rollback notes."
+      ]
+    },
+    "harness-core": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-core",
+        "path": "src"
+      },
+      "startHere": "docs/for-agents/packages/harness-core.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-core.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "src"
+      ],
+      "checks": [
+        "pnpm typecheck",
+        "pnpm test"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "The @agentskit/harness CLI, loop, verification kernel and adapters."
+      ]
+    },
+    "harness-docs": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-docs",
+        "path": "docs"
+      },
+      "startHere": "docs/for-agents/packages/harness-docs.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-docs.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "docs"
+      ],
+      "checks": [
+        "pnpm docs:generate --check"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Repository design docs, ADRs, stability records and the agent handoffs."
+      ]
+    },
+    "harness-evals": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-evals",
+        "path": "evals"
+      },
+      "startHere": "docs/for-agents/packages/harness-evals.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-evals.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "evals"
+      ],
+      "checks": [
+        "pnpm test:eval-battery"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Eval manifest used to score loop behavior."
+      ]
+    },
+    "harness-examples": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-examples",
+        "path": "examples"
+      },
+      "startHere": "docs/for-agents/packages/harness-examples.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-examples.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "examples"
+      ],
+      "checks": [
+        "node scripts/verify-harness-examples.mjs"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Runnable loop configs and minimum-profile samples."
+      ]
+    },
+    "harness-experimental": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-experimental",
+        "path": "experimental"
+      },
+      "startHere": "docs/for-agents/packages/harness-experimental.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-experimental.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "experimental"
+      ],
+      "checks": [
+        "pnpm typecheck"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Experimental cycle, discovery and pilot code kept outside the stable API."
+      ]
+    },
+    "harness-release": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-release",
+        "path": "release"
+      },
+      "startHere": "docs/for-agents/packages/harness-release.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-release.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "release"
+      ],
+      "checks": [
+        "node scripts/verify-release-evidence.mjs"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Release manifest, notes and qualification evidence."
+      ]
+    },
+    "harness-scripts": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-scripts",
+        "path": "scripts"
+      },
+      "startHere": "docs/for-agents/packages/harness-scripts.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-scripts.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "scripts"
+      ],
+      "checks": [
+        "pnpm test:docs-artifacts"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Repository generators, verifiers and node --test suites run by the CI."
+      ]
+    },
     "harness-site": {
       "type": "agent-handoff",
       "schemaVersion": 1,
@@ -10033,12 +10506,80 @@
       "notes": [
         "Public Fumadocs product site and its curated documentation."
       ]
+    },
+    "harness-skills": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-skills",
+        "path": "skills"
+      },
+      "startHere": "docs/for-agents/packages/harness-skills.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-skills.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "skills"
+      ],
+      "checks": [
+        "pnpm test:loop"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Agent skills shipped with the harness (loop skill)."
+      ]
+    },
+    "harness-tests": {
+      "type": "agent-handoff",
+      "schemaVersion": 1,
+      "source": ".doc-bridge/index.json",
+      "target": {
+        "type": "package",
+        "id": "harness-tests",
+        "path": "test"
+      },
+      "startHere": "docs/for-agents/packages/harness-tests.md",
+      "readBeforeEditing": [
+        "docs/for-agents/packages/harness-tests.md",
+        "AGENTS.md"
+      ],
+      "editRoots": [
+        "test"
+      ],
+      "checks": [
+        "pnpm test"
+      ],
+      "humanDoc": "https://harness.agentskit.io/docs",
+      "bridge": {
+        "humanDoc": "external"
+      },
+      "notes": [
+        "Vitest suites, fixtures and helpers for the @agentskit/harness package."
+      ]
     }
   },
   "lookup": {
     "packages": [
       "ecosystem-manifest",
-      "harness-site"
+      "harness-benchmarks",
+      "harness-capabilities",
+      "harness-compatibility",
+      "harness-core",
+      "harness-docs",
+      "harness-evals",
+      "harness-examples",
+      "harness-experimental",
+      "harness-release",
+      "harness-scripts",
+      "harness-site",
+      "harness-skills",
+      "harness-tests"
     ],
     "ownership": {
       "ecosystem-manifest": {
@@ -10052,6 +10593,117 @@
         "humanDoc": "https://harness.agentskit.io/docs",
         "agentDoc": "docs/for-agents/packages/ecosystem-manifest.md"
       },
+      "harness-benchmarks": {
+        "id": "harness-benchmarks",
+        "path": "benchmarks",
+        "checks": [
+          "pnpm test"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Recorded benchmark baselines and eval results.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-benchmarks.md"
+      },
+      "harness-capabilities": {
+        "id": "harness-capabilities",
+        "path": "capabilities",
+        "checks": [
+          "pnpm test:capabilities"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Generated public-surface capability manifest.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-capabilities.md"
+      },
+      "harness-compatibility": {
+        "id": "harness-compatibility",
+        "path": "compatibility",
+        "checks": [
+          "pnpm test:compatibility"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Compatibility manifest, report and migration/rollback notes.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-compatibility.md"
+      },
+      "harness-core": {
+        "id": "harness-core",
+        "path": "src",
+        "checks": [
+          "pnpm typecheck",
+          "pnpm test"
+        ],
+        "checksSource": "ownership",
+        "purpose": "The @agentskit/harness CLI, loop, verification kernel and adapters.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-core.md"
+      },
+      "harness-docs": {
+        "id": "harness-docs",
+        "path": "docs",
+        "checks": [
+          "pnpm docs:generate --check"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Repository design docs, ADRs, stability records and the agent handoffs.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-docs.md"
+      },
+      "harness-evals": {
+        "id": "harness-evals",
+        "path": "evals",
+        "checks": [
+          "pnpm test:eval-battery"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Eval manifest used to score loop behavior.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-evals.md"
+      },
+      "harness-examples": {
+        "id": "harness-examples",
+        "path": "examples",
+        "checks": [
+          "node scripts/verify-harness-examples.mjs"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Runnable loop configs and minimum-profile samples.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-examples.md"
+      },
+      "harness-experimental": {
+        "id": "harness-experimental",
+        "path": "experimental",
+        "checks": [
+          "pnpm typecheck"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Experimental cycle, discovery and pilot code kept outside the stable API.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-experimental.md"
+      },
+      "harness-release": {
+        "id": "harness-release",
+        "path": "release",
+        "checks": [
+          "node scripts/verify-release-evidence.mjs"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Release manifest, notes and qualification evidence.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-release.md"
+      },
+      "harness-scripts": {
+        "id": "harness-scripts",
+        "path": "scripts",
+        "checks": [
+          "pnpm test:docs-artifacts"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Repository generators, verifiers and node --test suites run by the CI.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-scripts.md"
+      },
       "harness-site": {
         "id": "harness-site",
         "path": "apps/docs",
@@ -10062,6 +10714,28 @@
         "purpose": "Public Fumadocs product site and its curated documentation.",
         "humanDoc": "https://harness.agentskit.io/docs",
         "agentDoc": "docs/for-agents/packages/harness-site.md"
+      },
+      "harness-skills": {
+        "id": "harness-skills",
+        "path": "skills",
+        "checks": [
+          "pnpm test:loop"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Agent skills shipped with the harness (loop skill).",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-skills.md"
+      },
+      "harness-tests": {
+        "id": "harness-tests",
+        "path": "test",
+        "checks": [
+          "pnpm test"
+        ],
+        "checksSource": "ownership",
+        "purpose": "Vitest suites, fixtures and helpers for the @agentskit/harness package.",
+        "humanDoc": "https://harness.agentskit.io/docs",
+        "agentDoc": "docs/for-agents/packages/harness-tests.md"
       }
     },
     "intents": {
@@ -10082,8 +10756,8 @@
     }
   },
   "inputs": {
-    "hash": "11386820ec2e7aa381a6044486fc3a492b7d027ba908bac85ae366e76b474f22",
-    "fileCount": 649,
+    "hash": "527740541ca2e5a2e74e12ffb78bb813d65425411e8196b49a7a5afc596357a6",
+    "fileCount": 664,
     "projectionVersion": 2
   },
   "retrieval": {
@@ -10105,11 +10779,11 @@
   "projection": {
     "type": "retrieval-index",
     "schemaVersion": 1,
-    "contentHash": "dbdb8756780b18dc840aa87acece41c349abe9feaf016509d29a860382690874",
+    "contentHash": "78ab201073141b335735e8b77f2ded8fce7b1659cf344b39c45708794ce0463c",
     "contentHashAlgo": "sha256-semantic-v1",
-    "snapshotHash": "04562bc7c868ed5f57f319216f715a000605c4c4c7d128b94a17108cc5b323f3",
+    "snapshotHash": "c516d9bcde70d6ef68ea71cf4ad0ca8f73add4c5bc19bf06876695b1e02d6b6d",
     "overlayHash": "f99666ff9119084dd25c2974ae64eb6935ec2aa785ff5ad478fb9d541f7a5e94",
-    "configurationHash": "497822431910cd9fa7d674a48a9f0b96fbbbf779f22a001de0b52252117fe3ab",
+    "configurationHash": "9d991c87366c55866fb598cfa41b6312c6be8636b05097dbf856448e5315df19",
     "lexiconVersion": 1,
     "graphMetricsVersion": "1.0.0",
     "weights": {
@@ -10127,7 +10801,7 @@
     },
     "lexical": {
       "version": 1,
-      "documentCount": 627,
+      "documentCount": 650,
       "fieldNames": [
         "aliases",
         "body",
@@ -10138,13 +10812,13 @@
         "title"
       ],
       "averageFieldLength": {
-        "aliases": 2.9011164274322168,
-        "body": 47.344497607655505,
-        "headings": 3.8963317384370018,
-        "path": 6.087719298245614,
-        "summary": 3.082934609250399,
-        "symbols": 13.437001594896332,
-        "title": 4.035087719298246
+        "aliases": 3.0984615384615384,
+        "body": 47.66307692307692,
+        "headings": 3.9153846153846152,
+        "path": 6.030769230769231,
+        "summary": 3.32,
+        "symbols": 12.961538461538462,
+        "title": 3.996923076923077
       }
     },
     "entries": [
@@ -10172,7 +10846,7 @@
           "aliases": "harness-site area ownership"
         },
         "graph": {
-          "pagerank": 0.039241,
+          "pagerank": 0.028797,
           "inboundLinks": 2,
           "coveredBy": [
             "document:docs/for-agents/packages/harness-site.md"
@@ -10450,29 +11124,47 @@
         "id": "area:examples",
         "kind": "area",
         "path": "examples",
-        "title": "examples",
-        "aliases": [],
+        "title": "harness-examples",
+        "summary": "Runnable loop configs and minimum-profile samples.",
+        "audience": "agent",
+        "aliases": [
+          "harness-examples"
+        ],
         "tags": [
-          "area"
+          "area",
+          "ownership"
         ],
         "fields": {
-          "title": "examples",
-          "headings": "",
+          "title": "harness-examples",
+          "headings": "harness-examples Change rules Check",
           "path": "examples",
           "symbols": "",
-          "summary": "",
-          "body": "",
-          "aliases": "area"
+          "summary": "Runnable loop configs and minimum-profile samples.",
+          "body": "harness-examples examples — Runnable loop configs and minimum-profile samples. Change rules - Keep changes inside examples scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check node scripts/verify-harness-examples.mjs",
+          "aliases": "harness-examples area ownership"
         },
         "graph": {
-          "pagerank": 0,
-          "inboundLinks": 1,
-          "coveredBy": [],
+          "pagerank": 0.028797,
+          "inboundLinks": 2,
+          "coveredBy": [
+            "document:docs/for-agents/packages/harness-examples.md"
+          ],
           "mentionedBy": [
+            "document:docs/for-agents/packages/harness-examples.md",
             "document:docs/GETTING-STARTED.md"
           ],
           "packageId": "package:@agentskit/harness",
           "inbound": [
+            {
+              "kind": "covers",
+              "id": "document:docs/for-agents/packages/harness-examples.md",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-examples.md",
+              "confidence": "observed"
+            },
             {
               "kind": "mentions",
               "id": "document:docs/GETTING-STARTED.md",
@@ -10481,70 +11173,105 @@
           ],
           "outbound": []
         },
-        "contentHash": "b80a9432b9e63e16c61b4d7df80bb70e9c0449619adda340a165bffce3d16f56",
+        "contentHash": "4450a05fbdefddd672049c3c44dad1fccc5ce1b92b285fff21dff5724f58e706",
         "provenance": "observed",
-        "confidence": "observed"
+        "confidence": "observed",
+        "ownershipId": "harness-examples"
       },
       {
         "id": "area:experimental",
         "kind": "area",
         "path": "experimental",
-        "title": "experimental",
-        "aliases": [],
+        "title": "harness-experimental",
+        "summary": "Experimental cycle, discovery and pilot code kept outside the stable API.",
+        "audience": "agent",
+        "aliases": [
+          "harness-experimental"
+        ],
         "tags": [
-          "area"
+          "area",
+          "ownership"
         ],
         "fields": {
-          "title": "experimental",
-          "headings": "",
+          "title": "harness-experimental",
+          "headings": "harness-experimental Change rules Check",
           "path": "experimental",
           "symbols": "",
-          "summary": "",
-          "body": "",
-          "aliases": "area"
+          "summary": "Experimental cycle, discovery and pilot code kept outside the stable API.",
+          "body": "harness-experimental experimental — Experimental cycle, discovery and pilot code kept outside the stable API. Change rules - Keep changes inside experimental scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm typecheck",
+          "aliases": "harness-experimental area ownership"
         },
         "graph": {
-          "pagerank": 0,
-          "inboundLinks": 0,
-          "coveredBy": [],
-          "mentionedBy": [],
+          "pagerank": 0.028797,
+          "inboundLinks": 1,
+          "coveredBy": [
+            "document:docs/for-agents/packages/harness-experimental.md"
+          ],
+          "mentionedBy": [
+            "document:docs/for-agents/packages/harness-experimental.md"
+          ],
           "packageId": "package:@agentskit/harness",
-          "inbound": [],
+          "inbound": [
+            {
+              "kind": "covers",
+              "id": "document:docs/for-agents/packages/harness-experimental.md",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-experimental.md",
+              "confidence": "observed"
+            }
+          ],
           "outbound": []
         },
-        "contentHash": "752bd992c3fbd71e644ee682498d132533e9b99dfae6788caa11c06ad4c5a822",
+        "contentHash": "426daf852fb4927b4e74bd2aba7e73ab7206dd631c77a21a6d1baecc87984844",
         "provenance": "observed",
-        "confidence": "observed"
+        "confidence": "observed",
+        "ownershipId": "harness-experimental"
       },
       {
         "id": "area:scripts",
         "kind": "area",
         "path": "scripts",
-        "title": "scripts",
-        "aliases": [],
+        "title": "Harness scripts",
+        "summary": "Repository generators, verifiers and node --test suites run by the CI.",
+        "audience": "agent",
+        "aliases": [
+          "harness-scripts"
+        ],
         "tags": [
-          "area"
+          "area",
+          "ownership"
         ],
         "fields": {
-          "title": "scripts",
-          "headings": "",
+          "title": "Harness scripts",
+          "headings": "Harness scripts Layout Change rules Check",
           "path": "scripts",
           "symbols": "",
-          "summary": "",
-          "body": "",
-          "aliases": "area"
+          "summary": "Repository generators, verifiers and node --test suites run by the CI.",
+          "body": "Harness scripts scripts holds the repository generators and verifiers that the CI runs; none of it ships in the npm package. Layout - scripts/gen- -reference.mjs , scripts/build-docs-artifacts.mjs — generated reference docs ( pnpm docs:generate ). - scripts/generate-doc-bridge-config.mjs — writes doc-bridge.config.json ( pnpm docs:bridge:config ). - scripts/generate-capability-manifest.mjs — writes capabilities/public-surface.json ( pnpm test:capabilities ). - scripts/check-public-api.mjs — guards docs/stability/public-api-v1.json . - scripts/verify- .mjs — release, docs, dependency-direction and package verifiers. - scripts/ .test.mjs — node --test suites, run by pnpm test:docs-artifacts (outside vitest). - scripts/lib , scripts/ci — shared helpers and CI-only scripts. Change rules - Changing a generator means running it again and committing its output in the same change. - Keep scripts free of tracker or provider dependencies ( scripts/verify-dependency-directions.mjs ). - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm test:docs-artifacts , plus the --check mode of the generator you changed.",
+          "aliases": "harness-scripts area ownership"
         },
         "graph": {
-          "pagerank": 0,
-          "inboundLinks": 3,
-          "coveredBy": [],
+          "pagerank": 0.028797,
+          "inboundLinks": 4,
+          "coveredBy": [
+            "document:docs/for-agents/packages/harness-scripts.md"
+          ],
           "mentionedBy": [
             "document:AGENTS.md",
             "document:changelog.d/305.md",
-            "document:CONTRIBUTING.md"
+            "document:CONTRIBUTING.md",
+            "document:docs/for-agents/packages/harness-scripts.md"
           ],
           "packageId": "package:@agentskit/harness",
           "inbound": [
+            {
+              "kind": "covers",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
+              "confidence": "declared"
+            },
             {
               "kind": "mentions",
               "id": "document:AGENTS.md",
@@ -10559,13 +11286,77 @@
               "kind": "mentions",
               "id": "document:CONTRIBUTING.md",
               "confidence": "fuzzy"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
+              "confidence": "observed"
             }
           ],
           "outbound": []
         },
-        "contentHash": "5ff0c36767c533f35dd89f3de9b34c9e6f3514dc69d65bcfc5a88ccaeb50683d",
+        "contentHash": "a25d918646d90547fa2146ea264d490d9d41561e4a898bf2f0f7e67f42e77397",
         "provenance": "observed",
-        "confidence": "observed"
+        "confidence": "observed",
+        "ownershipId": "harness-scripts"
+      },
+      {
+        "id": "area:src",
+        "kind": "area",
+        "path": "src",
+        "title": "Harness core",
+        "summary": "The @agentskit/harness CLI, loop, verification kernel and adapters.",
+        "audience": "agent",
+        "aliases": [
+          "harness-core"
+        ],
+        "tags": [
+          "area",
+          "ownership"
+        ],
+        "fields": {
+          "title": "Harness core",
+          "headings": "Harness core Layout Change rules Check",
+          "path": "src",
+          "symbols": "",
+          "summary": "The @agentskit/harness CLI, loop, verification kernel and adapters.",
+          "body": "Harness core src is the @agentskit/harness package: the CLI, the loop, the verification kernel and its adapters. Layout - src/cli.ts — the ak-harness / ak-verify entrypoint; changing it means regenerating the reference docs. - src/kernel — contract, verification and event vocabulary; no provider or tracker dependency here. - src/loop , src/execution , src/delivery — the issue-to-release loop and its delivery steps. - src/adapters — provider, agent, code-review and doc-bridge adapters. - src/profiles , src/context , src/record.ts , src/mvp.ts , src/ui — profiles, context, run records, the mvp command and the terminal UI. - src/index.ts — the public API; changes need pnpm check:public-api:update . Change rules - Keep files small and per capability (see AGENTS.md ). - New code needs a test under test/ ; coverage floors live in vitest.config.ts . - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm typecheck and pnpm vitest run test/<file .test.ts ; the full suite is pnpm test:coverage .",
+          "aliases": "harness-core area ownership"
+        },
+        "graph": {
+          "pagerank": 0.028797,
+          "inboundLinks": 2,
+          "coveredBy": [
+            "document:docs/for-agents/packages/harness-core.md"
+          ],
+          "mentionedBy": [
+            "document:docs/for-agents/packages/harness-core.md",
+            "document:docs/for-agents/packages/harness-tests.md"
+          ],
+          "packageId": "package:@agentskit/harness",
+          "inbound": [
+            {
+              "kind": "covers",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-tests.md",
+              "confidence": "observed"
+            }
+          ],
+          "outbound": []
+        },
+        "contentHash": "da8ccfd37484bb4a7ae07bd4229b67e91a2e725bb0d45339211b5b3ec233ae45",
+        "provenance": "observed",
+        "confidence": "observed",
+        "ownershipId": "harness-core"
       },
       {
         "id": "area:src/adapters",
@@ -10587,13 +11378,20 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 1,
+          "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/MODULE-BOUNDARIES.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
+            },
             {
               "kind": "mentions",
               "id": "document:docs/MODULE-BOUNDARIES.md",
@@ -10626,17 +11424,24 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
             "document:docs/ADR-0002-profiles-and-context.md",
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/MODULE-BOUNDARIES.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
               "kind": "mentions",
               "id": "document:docs/ADR-0002-profiles-and-context.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             },
             {
@@ -10671,13 +11476,20 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 1,
+          "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/MODULE-BOUNDARIES.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
+            },
             {
               "kind": "mentions",
               "id": "document:docs/MODULE-BOUNDARIES.md",
@@ -10710,17 +11522,24 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
             "document:docs/ADR-0004-run-metrics.md",
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/MODULE-BOUNDARIES.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
               "kind": "mentions",
               "id": "document:docs/ADR-0004-run-metrics.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             },
             {
@@ -10755,17 +11574,24 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
             "document:docs/ADR-0001-extensible-kernel.md",
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/MODULE-BOUNDARIES.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
               "kind": "mentions",
               "id": "document:docs/ADR-0001-extensible-kernel.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             },
             {
@@ -10800,15 +11626,17 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 5,
+          "inboundLinks": 6,
           "coveredBy": [],
           "mentionedBy": [
             "document:CHANGELOG.md",
             "document:docs/ADR-0027-keep-pushing-loop.md",
             "document:docs/ADR-0029-loop-resilience-pinning-intake.md",
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/LOOP.md",
             "document:docs/MODULE-BOUNDARIES.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
@@ -10825,6 +11653,11 @@
               "kind": "mentions",
               "id": "document:docs/ADR-0029-loop-resilience-pinning-intake.md",
               "confidence": "fuzzy"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
             },
             {
               "kind": "mentions",
@@ -10863,17 +11696,24 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
             "document:docs/ADR-0002-profiles-and-context.md",
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/MODULE-BOUNDARIES.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
               "kind": "mentions",
               "id": "document:docs/ADR-0002-profiles-and-context.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             },
             {
@@ -10908,23 +11748,18 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [
-            "document:CONTRIBUTING.md",
-            "document:docs/INVENTARIO.md"
+            "document:docs/for-agents/packages/harness-core.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
               "kind": "mentions",
-              "id": "document:CONTRIBUTING.md",
-              "confidence": "fuzzy"
-            },
-            {
-              "kind": "mentions",
-              "id": "document:docs/INVENTARIO.md",
-              "confidence": "fuzzy"
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
             }
           ],
           "outbound": []
@@ -10937,34 +11772,48 @@
         "id": "area:test",
         "kind": "area",
         "path": "test",
-        "title": "test",
-        "aliases": [],
+        "title": "Harness tests",
+        "summary": "Vitest suites, fixtures and helpers for the @agentskit/harness package.",
+        "audience": "agent",
+        "aliases": [
+          "harness-tests"
+        ],
         "tags": [
-          "area"
+          "area",
+          "ownership"
         ],
         "fields": {
-          "title": "test",
-          "headings": "",
+          "title": "Harness tests",
+          "headings": "Harness tests Layout Change rules Check",
           "path": "test",
           "symbols": "",
-          "summary": "",
-          "body": "",
-          "aliases": "area"
+          "summary": "Vitest suites, fixtures and helpers for the @agentskit/harness package.",
+          "body": "Harness tests test holds the vitest suites of the @agentskit/harness package, with their fixtures and helpers. Layout - test/ .test.ts , test/ .test.tsx — one suite per capability of src . - test/fixtures — static inputs used by the suites; changing an existing fixture needs a note in the PR. - test/helpers , test/git.ts — shared helpers (temporary repositories, git setup). Change rules - Tests never use the real HOME; create temporary directories. - Coverage floors for src/ live in vitest.config.ts ; new code needs a test here. - The loop-cross-platform CI job runs test/loop .test.ts on Linux, macOS and Windows: avoid timing and path assumptions. Check pnpm vitest run test/<file .test.ts for one suite; pnpm test for the whole package.",
+          "aliases": "harness-tests area ownership"
         },
         "graph": {
-          "pagerank": 0,
-          "inboundLinks": 6,
-          "coveredBy": [],
+          "pagerank": 0.028797,
+          "inboundLinks": 8,
+          "coveredBy": [
+            "document:docs/for-agents/packages/harness-tests.md"
+          ],
           "mentionedBy": [
             "document:AGENTS.md",
             "document:CONTRIBUTING.md",
             "document:docs/ADR-0045-fleet-runner.md",
             "document:docs/ADR-0047-independent-verifier-and-structured-lessons.md",
+            "document:docs/for-agents/packages/harness-core.md",
+            "document:docs/for-agents/packages/harness-tests.md",
             "document:docs/INVENTARIO.md",
             "document:docs/LOOP.md"
           ],
           "packageId": "package:@agentskit/harness",
           "inbound": [
+            {
+              "kind": "covers",
+              "id": "document:docs/for-agents/packages/harness-tests.md",
+              "confidence": "declared"
+            },
             {
               "kind": "mentions",
               "id": "document:AGENTS.md",
@@ -10987,6 +11836,16 @@
             },
             {
               "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "fuzzy"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-tests.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
               "id": "document:docs/INVENTARIO.md",
               "confidence": "fuzzy"
             },
@@ -10998,9 +11857,10 @@
           ],
           "outbound": []
         },
-        "contentHash": "4340de02c320faaa91ae09188e0cea12fa70640c22753b145faa8cef53fb056d",
+        "contentHash": "6dbb1aef75069d9417f8ad309b1f6eca6b58a6cd75bd8a09fc0cfa7da5122821",
         "provenance": "observed",
-        "confidence": "observed"
+        "confidence": "observed",
+        "ownershipId": "harness-tests"
       },
       {
         "id": "change-harness-docs",
@@ -11245,14 +12105,15 @@
           "aliases": "document unclassified"
         },
         "graph": {
-          "pagerank": 0.039241,
-          "inboundLinks": 5,
+          "pagerank": 0.028797,
+          "inboundLinks": 6,
           "coveredBy": [],
           "mentionedBy": [
             "document:apps/docs/content/docs/guides/agents.mdx",
             "document:CHANGELOG.md",
             "document:CLAUDE.md",
             "document:docs/adr/0048-scoped-verification.md",
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/LOOP.md"
           ],
           "inbound": [
@@ -11279,6 +12140,11 @@
             {
               "kind": "mentions",
               "id": "document:docs/adr/0048-scoped-verification.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             },
             {
@@ -13092,6 +13958,105 @@
         "confidence": "observed"
       },
       {
+        "id": "document:changelog.d/318.md",
+        "kind": "document",
+        "path": "changelog.d/318.md",
+        "title": "318.md",
+        "summary": "fix: declare every edit root (src, scripts, test) in doc-bridge config with for-agents handoff docs",
+        "audience": "human",
+        "aliases": [],
+        "tags": [
+          "document",
+          "project"
+        ],
+        "fields": {
+          "title": "318.md",
+          "headings": "",
+          "path": "changelog.d/318.md",
+          "symbols": "",
+          "summary": "fix: declare every edit root (src, scripts, test) in doc-bridge config with for-agents handoff docs",
+          "body": "fix: declare every edit root (src, scripts, test) in doc-bridge config with for-agents handoff docs",
+          "aliases": "document project"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "9c6b7bc2f1b0339be32276eb7230cf99cb3de07609618c76e97f4365aed40b3e",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:changelog.d/321.md",
+        "kind": "document",
+        "path": "changelog.d/321.md",
+        "title": "321.md",
+        "summary": "chore: declare doc-bridge ownership and agent docs for every remaining edit root",
+        "audience": "human",
+        "aliases": [],
+        "tags": [
+          "document",
+          "project"
+        ],
+        "fields": {
+          "title": "321.md",
+          "headings": "",
+          "path": "changelog.d/321.md",
+          "symbols": "",
+          "summary": "chore: declare doc-bridge ownership and agent docs for every remaining edit root",
+          "body": "chore: declare doc-bridge ownership and agent docs for every remaining edit root",
+          "aliases": "document project"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "ef22766917a9f7b14f6075cce06a80676093366754369de11bb87160651d047e",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:changelog.d/323.md",
+        "kind": "document",
+        "path": "changelog.d/323.md",
+        "title": "323.md",
+        "summary": "fix: cover the capabilities and docs edit roots in the doc-bridge config",
+        "audience": "human",
+        "aliases": [],
+        "tags": [
+          "document",
+          "project"
+        ],
+        "fields": {
+          "title": "323.md",
+          "headings": "",
+          "path": "changelog.d/323.md",
+          "symbols": "",
+          "summary": "fix: cover the capabilities and docs edit roots in the doc-bridge config",
+          "body": "fix: cover the capabilities and docs edit roots in the doc-bridge config",
+          "aliases": "document project"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "24d1fbbb9a962672714c22fcc0e0434853b06ac033effd11be343210a21d865c",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
         "id": "document:CHANGELOG.md",
         "kind": "document",
         "path": "CHANGELOG.md",
@@ -13113,11 +14078,22 @@
           "aliases": "document project"
         },
         "graph": {
-          "pagerank": 0.022599,
-          "inboundLinks": 3,
+          "pagerank": 0.016583,
+          "inboundLinks": 14,
           "coveredBy": [],
           "mentionedBy": [
             "document:.github/factory-playbook.md",
+            "document:docs/for-agents/packages/harness-benchmarks.md",
+            "document:docs/for-agents/packages/harness-capabilities.md",
+            "document:docs/for-agents/packages/harness-compatibility.md",
+            "document:docs/for-agents/packages/harness-core.md",
+            "document:docs/for-agents/packages/harness-docs.md",
+            "document:docs/for-agents/packages/harness-evals.md",
+            "document:docs/for-agents/packages/harness-examples.md",
+            "document:docs/for-agents/packages/harness-experimental.md",
+            "document:docs/for-agents/packages/harness-release.md",
+            "document:docs/for-agents/packages/harness-scripts.md",
+            "document:docs/for-agents/packages/harness-skills.md",
             "document:README.md",
             "document:release/notes.md"
           ],
@@ -13130,6 +14106,61 @@
             {
               "kind": "mentions",
               "id": "document:.github/factory-playbook.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-benchmarks.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-capabilities.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-compatibility.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-docs.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-evals.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-examples.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-experimental.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-release.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-skills.md",
               "confidence": "observed"
             },
             {
@@ -13426,7 +14457,7 @@
           "aliases": "document unclassified"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [
@@ -13509,7 +14540,7 @@
           "aliases": "document unclassified"
         },
         "graph": {
-          "pagerank": 0.030227,
+          "pagerank": 0.022181,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [],
@@ -13553,7 +14584,7 @@
           "aliases": "document unclassified"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
@@ -13616,7 +14647,7 @@
           "aliases": "document unclassified"
         },
         "graph": {
-          "pagerank": 0.030227,
+          "pagerank": 0.022181,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [],
@@ -13661,7 +14692,7 @@
           "aliases": "document project"
         },
         "graph": {
-          "pagerank": 0.022599,
+          "pagerank": 0.016583,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
@@ -13694,11 +14725,6 @@
             {
               "kind": "mentions",
               "id": "area:scripts",
-              "confidence": "fuzzy"
-            },
-            {
-              "kind": "mentions",
-              "id": "area:src/ui",
               "confidence": "fuzzy"
             },
             {
@@ -13904,7 +14930,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.02895,
+          "pagerank": 0.021244,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [],
@@ -14892,7 +15918,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.02895,
+          "pagerank": 0.021244,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [],
@@ -14947,7 +15973,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.030337,
+          "pagerank": 0.022262,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15002,7 +16028,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.032971,
+          "pagerank": 0.024195,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15244,7 +16270,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.025343,
+          "pagerank": 0.018597,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15294,7 +16320,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.028758,
+          "pagerank": 0.021103,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15344,7 +16370,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.023956,
+          "pagerank": 0.017579,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15394,7 +16420,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.030145,
+          "pagerank": 0.022121,
           "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15459,7 +16485,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.023956,
+          "pagerank": 0.017579,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15514,7 +16540,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.025343,
+          "pagerank": 0.018597,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15564,7 +16590,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 0,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15613,7 +16639,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 0,
           "coveredBy": [],
           "mentionedBy": [],
@@ -15957,7 +16983,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 0,
           "coveredBy": [],
           "mentionedBy": [],
@@ -16036,7 +17062,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.121286,
+          "pagerank": 0.089004,
           "inboundLinks": 5,
           "coveredBy": [],
           "mentionedBy": [],
@@ -16121,7 +17147,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.022599,
+          "pagerank": 0.016583,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [],
@@ -16408,6 +17434,586 @@
         "confidence": "observed"
       },
       {
+        "id": "document:docs/for-agents/packages/harness-benchmarks.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-benchmarks.md",
+        "title": "harness-benchmarks",
+        "summary": "benchmarks — Recorded benchmark baselines and eval results.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-benchmarks",
+          "headings": "harness-benchmarks Change rules Check",
+          "path": "docs/for-agents/packages/harness-benchmarks.md",
+          "symbols": "",
+          "summary": "benchmarks — Recorded benchmark baselines and eval results.",
+          "body": "harness-benchmarks benchmarks — Recorded benchmark baselines and eval results. Change rules - Keep changes inside benchmarks scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm test",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "unresolved:harness-benchmarks",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "5a5fcd1fa8ff55c0c5e5e109e8c7bc05d9888b9fc465fbe0742e57957cba0bea",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-capabilities.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-capabilities.md",
+        "title": "harness-capabilities",
+        "summary": "capabilities — Generated public-surface capability manifest.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-capabilities",
+          "headings": "harness-capabilities Change rules Check",
+          "path": "docs/for-agents/packages/harness-capabilities.md",
+          "symbols": "",
+          "summary": "capabilities — Generated public-surface capability manifest.",
+          "body": "harness-capabilities capabilities — Generated public-surface capability manifest. Change rules - Keep changes inside capabilities scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm test:capabilities",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "unresolved:harness-capabilities",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "618aa40ac2e1e5ba87ef6ccc80786d0f6a0530a62c04a47cb2f0b56c49a9844f",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-compatibility.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-compatibility.md",
+        "title": "harness-compatibility",
+        "summary": "compatibility — Compatibility manifest, report and migration/rollback notes.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-compatibility",
+          "headings": "harness-compatibility Change rules Check",
+          "path": "docs/for-agents/packages/harness-compatibility.md",
+          "symbols": "",
+          "summary": "compatibility — Compatibility manifest, report and migration/rollback notes.",
+          "body": "harness-compatibility compatibility — Compatibility manifest, report and migration/rollback notes. Change rules - Keep changes inside compatibility scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm test:compatibility",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "unresolved:harness-compatibility",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "4b6731baea254faac5e85ba9fa4ab436f893d6a44b9ca9607cb22e363f62b120",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-core.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-core.md",
+        "title": "Harness core",
+        "summary": "src is the @agentskit/harness package: the CLI, the loop, the verification kernel and its adapters.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "Harness core",
+          "headings": "Harness core Layout Change rules Check",
+          "path": "docs/for-agents/packages/harness-core.md",
+          "symbols": "",
+          "summary": "src is the @agentskit/harness package: the CLI, the loop, the verification kernel and its adapters.",
+          "body": "Harness core src is the @agentskit/harness package: the CLI, the loop, the verification kernel and its adapters. Layout - src/cli.ts — the ak-harness / ak-verify entrypoint; changing it means regenerating the reference docs. - src/kernel — contract, verification and event vocabulary; no provider or tracker dependency here. - src/loop , src/execution , src/delivery — the issue-to-release loop and its delivery steps. - src/adapters — provider, agent, code-review and doc-bridge adapters. - src/profiles , src/context , src/record.ts , src/mvp.ts , src/ui — profiles, context, run records, the mvp command and the terminal UI. - src/index.ts — the public API; changes need pnpm check:public-api:update . Change rules - Keep files small and per capability (see AGENTS.md ). - New code needs a test under test/ ; coverage floors live in vitest.config.ts . - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm typecheck and pnpm vitest run test/<file .test.ts ; the full suite is pnpm test:coverage .",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0.015566,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "area:src",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/adapters",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/context",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/delivery",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/execution",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/kernel",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/loop",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/profiles",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src/ui",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:test",
+              "confidence": "fuzzy"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:AGENTS.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:src/cli.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:src/index.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:src/mvp.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:src/record.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:vitest.config.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "package:@agentskit/harness",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "7d882bd5f901ca701e5a03c7149e7ebe739c2dbf0bd0d3c8925d7f56ed40251f",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-docs.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-docs.md",
+        "title": "harness-docs",
+        "summary": "docs — Repository design docs, ADRs, stability records and the agent handoffs.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-docs",
+          "headings": "harness-docs Change rules Check",
+          "path": "docs/for-agents/packages/harness-docs.md",
+          "symbols": "",
+          "summary": "docs — Repository design docs, ADRs, stability records and the agent handoffs.",
+          "body": "harness-docs docs — Repository design docs, ADRs, stability records and the agent handoffs. Change rules - Keep changes inside docs scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm docs:generate --check",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0.015566,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "package:@agentskit/harness-docs",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions-symbol",
+              "id": "module:apps/docs/source.config.ts",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "adab89fa301a6b4d7cbae46f6bed26b51951d10f72fdec87e9a31cf31320a676",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-evals.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-evals.md",
+        "title": "harness-evals",
+        "summary": "evals — Eval manifest used to score loop behavior.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-evals",
+          "headings": "harness-evals Change rules Check",
+          "path": "docs/for-agents/packages/harness-evals.md",
+          "symbols": "",
+          "summary": "evals — Eval manifest used to score loop behavior.",
+          "body": "harness-evals evals — Eval manifest used to score loop behavior. Change rules - Keep changes inside evals scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm test:eval-battery",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "unresolved:harness-evals",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "ac8a72f5d64cd3540ed3a1e2b6c23a8eea3ad7bfefe35724e98ccd1af632cab9",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-examples.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-examples.md",
+        "title": "harness-examples",
+        "summary": "examples — Runnable loop configs and minimum-profile samples.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-examples",
+          "headings": "harness-examples Change rules Check",
+          "path": "docs/for-agents/packages/harness-examples.md",
+          "symbols": "",
+          "summary": "examples — Runnable loop configs and minimum-profile samples.",
+          "body": "harness-examples examples — Runnable loop configs and minimum-profile samples. Change rules - Keep changes inside examples scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check node scripts/verify-harness-examples.mjs",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0.015566,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "area:examples",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:examples",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "cac2daa422300c1b77ded6ddd2586f22a0d29a0dc3d22e79a91f05ef7d6b78da",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-experimental.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-experimental.md",
+        "title": "harness-experimental",
+        "summary": "experimental — Experimental cycle, discovery and pilot code kept outside the stable API.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-experimental",
+          "headings": "harness-experimental Change rules Check",
+          "path": "docs/for-agents/packages/harness-experimental.md",
+          "symbols": "",
+          "summary": "experimental — Experimental cycle, discovery and pilot code kept outside the stable API.",
+          "body": "harness-experimental experimental — Experimental cycle, discovery and pilot code kept outside the stable API. Change rules - Keep changes inside experimental scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm typecheck",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0.015566,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "area:experimental",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:experimental",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "c93f76b4f504c77e18dfca57c9a3e576ee8c876b6ee0adb1e46ab62f5270fa04",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-release.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-release.md",
+        "title": "harness-release",
+        "summary": "release — Release manifest, notes and qualification evidence.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-release",
+          "headings": "harness-release Change rules Check",
+          "path": "docs/for-agents/packages/harness-release.md",
+          "symbols": "",
+          "summary": "release — Release manifest, notes and qualification evidence.",
+          "body": "harness-release release — Release manifest, notes and qualification evidence. Change rules - Keep changes inside release scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check node scripts/verify-release-evidence.mjs",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "unresolved:harness-release",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "8fb4d41666f89b6730f846ebdea98e2557c01d34be0c5820a7819e01845ae108",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-scripts.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-scripts.md",
+        "title": "Harness scripts",
+        "summary": "scripts holds the repository generators and verifiers that the CI runs; none of it ships in the npm package.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "Harness scripts",
+          "headings": "Harness scripts Layout Change rules Check",
+          "path": "docs/for-agents/packages/harness-scripts.md",
+          "symbols": "",
+          "summary": "scripts holds the repository generators and verifiers that the CI runs; none of it ships in the npm package.",
+          "body": "Harness scripts scripts holds the repository generators and verifiers that the CI runs; none of it ships in the npm package. Layout - scripts/gen- -reference.mjs , scripts/build-docs-artifacts.mjs — generated reference docs ( pnpm docs:generate ). - scripts/generate-doc-bridge-config.mjs — writes doc-bridge.config.json ( pnpm docs:bridge:config ). - scripts/generate-capability-manifest.mjs — writes capabilities/public-surface.json ( pnpm test:capabilities ). - scripts/check-public-api.mjs — guards docs/stability/public-api-v1.json . - scripts/verify- .mjs — release, docs, dependency-direction and package verifiers. - scripts/ .test.mjs — node --test suites, run by pnpm test:docs-artifacts (outside vitest). - scripts/lib , scripts/ci — shared helpers and CI-only scripts. Change rules - Changing a generator means running it again and committing its output in the same change. - Keep scripts free of tracker or provider dependencies ( scripts/verify-dependency-directions.mjs ). - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm test:docs-artifacts , plus the --check mode of the generator you changed.",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0.015566,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "area:scripts",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:scripts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:scripts/build-docs-artifacts.mjs",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:scripts/check-public-api.mjs",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:scripts/generate-capability-manifest.mjs",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:scripts/generate-doc-bridge-config.mjs",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:scripts/verify-dependency-directions.mjs",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "13f8a9f678dc0c11027fd5a3c2362f8beb3dedcc277b3da9698de887d95d0d7b",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
         "id": "document:docs/for-agents/packages/harness-site.md",
         "kind": "document",
         "path": "docs/for-agents/packages/harness-site.md",
@@ -16430,7 +18036,7 @@
           "aliases": "document agent package"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 0,
           "coveredBy": [],
           "mentionedBy": [],
@@ -16513,6 +18119,116 @@
         "confidence": "observed"
       },
       {
+        "id": "document:docs/for-agents/packages/harness-skills.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-skills.md",
+        "title": "harness-skills",
+        "summary": "skills — Agent skills shipped with the harness (loop skill).",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "harness-skills",
+          "headings": "harness-skills Change rules Check",
+          "path": "docs/for-agents/packages/harness-skills.md",
+          "symbols": "",
+          "summary": "skills — Agent skills shipped with the harness (loop skill).",
+          "body": "harness-skills skills — Agent skills shipped with the harness (loop skill). Change rules - Keep changes inside skills scoped to the ticket; regenerate any derived artifact in the same change. - Add a changelog.d/<ticket .md fragment instead of editing CHANGELOG.md . Check pnpm test:loop",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "unresolved:harness-skills",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:CHANGELOG.md",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "327dcd6baf34d2c948403e755dfd925d8b644b028a182d6d4a019d20b9817c11",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:docs/for-agents/packages/harness-tests.md",
+        "kind": "document",
+        "path": "docs/for-agents/packages/harness-tests.md",
+        "title": "Harness tests",
+        "summary": "test holds the vitest suites of the @agentskit/harness package, with their fixtures and helpers.",
+        "audience": "agent",
+        "aliases": [],
+        "tags": [
+          "document",
+          "agent",
+          "package"
+        ],
+        "fields": {
+          "title": "Harness tests",
+          "headings": "Harness tests Layout Change rules Check",
+          "path": "docs/for-agents/packages/harness-tests.md",
+          "symbols": "",
+          "summary": "test holds the vitest suites of the @agentskit/harness package, with their fixtures and helpers.",
+          "body": "Harness tests test holds the vitest suites of the @agentskit/harness package, with their fixtures and helpers. Layout - test/ .test.ts , test/ .test.tsx — one suite per capability of src . - test/fixtures — static inputs used by the suites; changing an existing fixture needs a note in the PR. - test/helpers , test/git.ts — shared helpers (temporary repositories, git setup). Change rules - Tests never use the real HOME; create temporary directories. - Coverage floors for src/ live in vitest.config.ts ; new code needs a test here. - The loop-cross-platform CI job runs test/loop .test.ts on Linux, macOS and Windows: avoid timing and path assumptions. Check pnpm vitest run test/<file .test.ts for one suite; pnpm test for the whole package.",
+          "aliases": "document agent package"
+        },
+        "graph": {
+          "pagerank": 0.015566,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "covers",
+              "id": "area:test",
+              "confidence": "declared"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:src",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "area:test",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:test/git.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "module:vitest.config.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "package:@agentskit/harness",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "02327e054b8f1d88fd2392b39973e100761678cc2648d1946c0aac2a1b00a4bc",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
         "id": "document:docs/GETTING-STARTED.md",
         "kind": "document",
         "path": "docs/GETTING-STARTED.md",
@@ -16534,7 +18250,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.022599,
+          "pagerank": 0.016583,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
@@ -16662,7 +18378,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.02895,
+          "pagerank": 0.021244,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
@@ -16681,11 +18397,6 @@
             }
           ],
           "outbound": [
-            {
-              "kind": "mentions",
-              "id": "area:src/ui",
-              "confidence": "fuzzy"
-            },
             {
               "kind": "mentions",
               "id": "area:test",
@@ -16749,7 +18460,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.036416,
+          "pagerank": 0.026723,
           "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
@@ -17041,7 +18752,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
@@ -17461,7 +19172,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.04042,
+          "pagerank": 0.029662,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [
@@ -17577,7 +19288,7 @@
           "aliases": "document human"
         },
         "graph": {
-          "pagerank": 0.027401,
+          "pagerank": 0.020107,
           "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
@@ -17676,7 +19387,7 @@
           "aliases": "document unclassified"
         },
         "graph": {
-          "pagerank": 0.022599,
+          "pagerank": 0.016583,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [
@@ -17722,7 +19433,7 @@
           "aliases": "document project"
         },
         "graph": {
-          "pagerank": 0.021212,
+          "pagerank": 0.015566,
           "inboundLinks": 0,
           "coveredBy": [],
           "mentionedBy": [],
@@ -17860,7 +19571,7 @@
           "aliases": "document unclassified"
         },
         "graph": {
-          "pagerank": 0.022599,
+          "pagerank": 0.016583,
           "inboundLinks": 1,
           "coveredBy": [],
           "mentionedBy": [
@@ -18905,11 +20616,12 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 3,
+          "inboundLinks": 4,
           "coveredBy": [],
           "mentionedBy": [
             "document:CHANGELOG.md",
             "document:CONTRIBUTING.md",
+            "document:docs/for-agents/packages/harness-docs.md",
             "document:docs/PRD-0.4.0.md"
           ],
           "areaId": "area:apps/docs",
@@ -18923,6 +20635,11 @@
             {
               "kind": "mentions-symbol",
               "id": "document:CONTRIBUTING.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions-symbol",
+              "id": "document:docs/for-agents/packages/harness-docs.md",
               "confidence": "observed"
             },
             {
@@ -19344,10 +21061,11 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
             "document:docs/for-agents/packages/ecosystem-manifest.md",
+            "document:docs/for-agents/packages/harness-scripts.md",
             "document:docs/for-agents/packages/harness-site.md"
           ],
           "areaId": "area:scripts",
@@ -19356,6 +21074,11 @@
             {
               "kind": "mentions",
               "id": "document:docs/for-agents/packages/ecosystem-manifest.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
               "confidence": "observed"
             },
             {
@@ -19403,12 +21126,20 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 0,
+          "inboundLinks": 1,
           "coveredBy": [],
-          "mentionedBy": [],
+          "mentionedBy": [
+            "document:docs/for-agents/packages/harness-scripts.md"
+          ],
           "areaId": "area:scripts",
           "packageId": "package:@agentskit/harness",
-          "inbound": [],
+          "inbound": [
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
+              "confidence": "observed"
+            }
+          ],
           "outbound": []
         },
         "contentHash": "32ab05cceb913a33ef8c26eba6ceed0a49b48d14b0124394060152403b5f0a38",
@@ -19765,12 +21496,20 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 0,
+          "inboundLinks": 1,
           "coveredBy": [],
-          "mentionedBy": [],
+          "mentionedBy": [
+            "document:docs/for-agents/packages/harness-scripts.md"
+          ],
           "areaId": "area:scripts",
           "packageId": "package:@agentskit/harness",
-          "inbound": [],
+          "inbound": [
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
+              "confidence": "observed"
+            }
+          ],
           "outbound": []
         },
         "contentHash": "c00d05208b4e13c0aa3a11c513a1b8c3c0590578b83df44a1012801517e6c0c2",
@@ -19799,11 +21538,12 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 3,
           "coveredBy": [],
           "mentionedBy": [
             "document:.github/factory-playbook.md",
-            "document:docs/for-agents/packages/ecosystem-manifest.md"
+            "document:docs/for-agents/packages/ecosystem-manifest.md",
+            "document:docs/for-agents/packages/harness-scripts.md"
           ],
           "areaId": "area:scripts",
           "packageId": "package:@agentskit/harness",
@@ -19817,11 +21557,16 @@
               "kind": "mentions",
               "id": "document:docs/for-agents/packages/ecosystem-manifest.md",
               "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
+              "confidence": "observed"
             }
           ],
           "outbound": []
         },
-        "contentHash": "fc7b6491c45bcf701f81ea90edfd813b8ee8b87792b261233dc62c54c06cc2cb",
+        "contentHash": "a3f4f9cdc50e36a939e64d19f16d7e1a5280866bdd07a09437a7c1ffae715fdf",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -20135,10 +21880,11 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 1,
+          "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
-            "document:.github/factory-playbook.md"
+            "document:.github/factory-playbook.md",
+            "document:docs/for-agents/packages/harness-scripts.md"
           ],
           "areaId": "area:scripts",
           "packageId": "package:@agentskit/harness",
@@ -20151,6 +21897,11 @@
             {
               "kind": "mentions",
               "id": "document:.github/factory-playbook.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-scripts.md",
               "confidence": "observed"
             }
           ],
@@ -22604,7 +24355,7 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 9,
+          "inboundLinks": 10,
           "coveredBy": [],
           "mentionedBy": [
             "document:.github/factory-playbook.md",
@@ -22613,10 +24364,12 @@
             "document:docs/ADR-0016-baseline-evidence-digests.md",
             "document:docs/ADR-0021-event-lock-recovery.md",
             "document:docs/ADR-0026-kernel-adapters-boundary.md",
+            "document:docs/for-agents/packages/harness-core.md",
             "document:docs/INVENTARIO.md",
             "document:docs/MODULE-BOUNDARIES.md",
             "document:docs/PRD-0.4.0.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
@@ -22652,6 +24405,11 @@
             {
               "kind": "mentions",
               "id": "document:docs/ADR-0026-kernel-adapters-boundary.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             },
             {
@@ -24610,6 +26368,7 @@
           "inboundLinks": 0,
           "coveredBy": [],
           "mentionedBy": [],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
@@ -38777,11 +40536,13 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 1,
+          "inboundLinks": 2,
           "coveredBy": [],
           "mentionedBy": [
+            "document:docs/for-agents/packages/harness-core.md",
             "document:CHANGELOG.md"
           ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
@@ -38812,6 +40573,11 @@
             {
               "kind": "imports",
               "id": "module:test/mvp.test.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             },
             {
@@ -38923,9 +40689,12 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 0,
+          "inboundLinks": 1,
           "coveredBy": [],
-          "mentionedBy": [],
+          "mentionedBy": [
+            "document:docs/for-agents/packages/harness-core.md"
+          ],
+          "areaId": "area:src",
           "packageId": "package:@agentskit/harness",
           "inbound": [
             {
@@ -39091,6 +40860,11 @@
             {
               "kind": "imports",
               "id": "module:test/record.test.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
               "confidence": "observed"
             }
           ],
@@ -45642,9 +47416,11 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 0,
+          "inboundLinks": 1,
           "coveredBy": [],
-          "mentionedBy": [],
+          "mentionedBy": [
+            "document:docs/for-agents/packages/harness-tests.md"
+          ],
           "areaId": "area:test",
           "packageId": "package:@agentskit/harness",
           "inbound": [
@@ -45686,6 +47462,11 @@
             {
               "kind": "imports",
               "id": "module:test/loop-fleet-handoff.test.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-tests.md",
               "confidence": "observed"
             }
           ],
@@ -52968,11 +54749,13 @@
         },
         "graph": {
           "pagerank": 0,
-          "inboundLinks": 2,
+          "inboundLinks": 4,
           "coveredBy": [],
           "mentionedBy": [
             "document:.github/factory-playbook.md",
-            "document:CONTRIBUTING.md"
+            "document:CONTRIBUTING.md",
+            "document:docs/for-agents/packages/harness-core.md",
+            "document:docs/for-agents/packages/harness-tests.md"
           ],
           "packageId": "package:@agentskit/harness",
           "inbound": [
@@ -52984,6 +54767,16 @@
             {
               "kind": "mentions",
               "id": "document:CONTRIBUTING.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-tests.md",
               "confidence": "observed"
             }
           ],
@@ -53031,6 +54824,265 @@
         "ownershipId": "ecosystem-manifest"
       },
       {
+        "id": "ownership:harness-benchmarks",
+        "kind": "package",
+        "path": "benchmarks",
+        "title": "harness-benchmarks",
+        "summary": "Recorded benchmark baselines and eval results.",
+        "aliases": [
+          "harness-benchmarks",
+          "docs/for-agents/packages/harness-benchmarks.md",
+          "https://harness.agentskit.io/docs"
+        ],
+        "tags": [
+          "package",
+          "ownership"
+        ],
+        "fields": {
+          "title": "harness-benchmarks",
+          "headings": "",
+          "path": "benchmarks",
+          "symbols": "",
+          "summary": "Recorded benchmark baselines and eval results.",
+          "body": "",
+          "aliases": "harness-benchmarks docs/for-agents/packages/harness-benchmarks.md https://harness.agentskit.io/docs package ownership"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "ca1a833a49ff1e08e75768b364623037ac4cd63bed082ca5ace8dea6e7fa4f54",
+        "provenance": "declared",
+        "confidence": "declared",
+        "ownershipId": "harness-benchmarks"
+      },
+      {
+        "id": "ownership:harness-capabilities",
+        "kind": "package",
+        "path": "capabilities",
+        "title": "harness-capabilities",
+        "summary": "Generated public-surface capability manifest.",
+        "aliases": [
+          "harness-capabilities",
+          "docs/for-agents/packages/harness-capabilities.md",
+          "https://harness.agentskit.io/docs"
+        ],
+        "tags": [
+          "package",
+          "ownership"
+        ],
+        "fields": {
+          "title": "harness-capabilities",
+          "headings": "",
+          "path": "capabilities",
+          "symbols": "",
+          "summary": "Generated public-surface capability manifest.",
+          "body": "",
+          "aliases": "harness-capabilities docs/for-agents/packages/harness-capabilities.md https://harness.agentskit.io/docs package ownership"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "e43b3b1d37dbad9051b974663d7da84cc5cc3d133d7797e220721100e853f09e",
+        "provenance": "declared",
+        "confidence": "declared",
+        "ownershipId": "harness-capabilities"
+      },
+      {
+        "id": "ownership:harness-compatibility",
+        "kind": "package",
+        "path": "compatibility",
+        "title": "harness-compatibility",
+        "summary": "Compatibility manifest, report and migration/rollback notes.",
+        "aliases": [
+          "harness-compatibility",
+          "docs/for-agents/packages/harness-compatibility.md",
+          "https://harness.agentskit.io/docs"
+        ],
+        "tags": [
+          "package",
+          "ownership"
+        ],
+        "fields": {
+          "title": "harness-compatibility",
+          "headings": "",
+          "path": "compatibility",
+          "symbols": "",
+          "summary": "Compatibility manifest, report and migration/rollback notes.",
+          "body": "",
+          "aliases": "harness-compatibility docs/for-agents/packages/harness-compatibility.md https://harness.agentskit.io/docs package ownership"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "35fdb148ae84fbbe608e1fbef3e2f4f2a44e3551009da552b49329e2f7063b8a",
+        "provenance": "declared",
+        "confidence": "declared",
+        "ownershipId": "harness-compatibility"
+      },
+      {
+        "id": "ownership:harness-docs",
+        "kind": "package",
+        "path": "docs",
+        "title": "harness-docs",
+        "summary": "Repository design docs, ADRs, stability records and the agent handoffs.",
+        "aliases": [
+          "harness-docs",
+          "docs/for-agents/packages/harness-docs.md",
+          "https://harness.agentskit.io/docs"
+        ],
+        "tags": [
+          "package",
+          "ownership"
+        ],
+        "fields": {
+          "title": "harness-docs",
+          "headings": "",
+          "path": "docs",
+          "symbols": "",
+          "summary": "Repository design docs, ADRs, stability records and the agent handoffs.",
+          "body": "",
+          "aliases": "harness-docs docs/for-agents/packages/harness-docs.md https://harness.agentskit.io/docs package ownership"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "c98cec56a5fe284a6510591ae4772b385f3c0b824792487e9df23d0906d26203",
+        "provenance": "declared",
+        "confidence": "declared",
+        "ownershipId": "harness-docs"
+      },
+      {
+        "id": "ownership:harness-evals",
+        "kind": "package",
+        "path": "evals",
+        "title": "harness-evals",
+        "summary": "Eval manifest used to score loop behavior.",
+        "aliases": [
+          "harness-evals",
+          "docs/for-agents/packages/harness-evals.md",
+          "https://harness.agentskit.io/docs"
+        ],
+        "tags": [
+          "package",
+          "ownership"
+        ],
+        "fields": {
+          "title": "harness-evals",
+          "headings": "",
+          "path": "evals",
+          "symbols": "",
+          "summary": "Eval manifest used to score loop behavior.",
+          "body": "",
+          "aliases": "harness-evals docs/for-agents/packages/harness-evals.md https://harness.agentskit.io/docs package ownership"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "25e3e75ee1324fbbc3ef662f618c1f47d18adb5dd7807185debb2f595a10a30d",
+        "provenance": "declared",
+        "confidence": "declared",
+        "ownershipId": "harness-evals"
+      },
+      {
+        "id": "ownership:harness-release",
+        "kind": "package",
+        "path": "release",
+        "title": "harness-release",
+        "summary": "Release manifest, notes and qualification evidence.",
+        "aliases": [
+          "harness-release",
+          "docs/for-agents/packages/harness-release.md",
+          "https://harness.agentskit.io/docs"
+        ],
+        "tags": [
+          "package",
+          "ownership"
+        ],
+        "fields": {
+          "title": "harness-release",
+          "headings": "",
+          "path": "release",
+          "symbols": "",
+          "summary": "Release manifest, notes and qualification evidence.",
+          "body": "",
+          "aliases": "harness-release docs/for-agents/packages/harness-release.md https://harness.agentskit.io/docs package ownership"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "b5c15f0e99b708db431038b1b9d8a3dd561da28fb55fe64977eca0b543364adf",
+        "provenance": "declared",
+        "confidence": "declared",
+        "ownershipId": "harness-release"
+      },
+      {
+        "id": "ownership:harness-skills",
+        "kind": "package",
+        "path": "skills",
+        "title": "harness-skills",
+        "summary": "Agent skills shipped with the harness (loop skill).",
+        "aliases": [
+          "harness-skills",
+          "docs/for-agents/packages/harness-skills.md",
+          "https://harness.agentskit.io/docs"
+        ],
+        "tags": [
+          "package",
+          "ownership"
+        ],
+        "fields": {
+          "title": "harness-skills",
+          "headings": "",
+          "path": "skills",
+          "symbols": "",
+          "summary": "Agent skills shipped with the harness (loop skill).",
+          "body": "",
+          "aliases": "harness-skills docs/for-agents/packages/harness-skills.md https://harness.agentskit.io/docs package ownership"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "483dac78173ae64a0d6a5922dd9252ff7435a30e35b220e6cc5789b02f00f426",
+        "provenance": "declared",
+        "confidence": "declared",
+        "ownershipId": "harness-skills"
+      },
+      {
         "id": "package:@agentskit/harness",
         "kind": "package",
         "path": ".",
@@ -53052,8 +55104,8 @@
           "aliases": "harness @agentskit/harness package"
         },
         "graph": {
-          "pagerank": 0.022599,
-          "inboundLinks": 8,
+          "pagerank": 0.016583,
+          "inboundLinks": 10,
           "coveredBy": [
             "document:README.md"
           ],
@@ -53062,6 +55114,8 @@
             "document:AGENTS.md",
             "document:apps/docs/content/docs/index.mdx",
             "document:CONTRIBUTING.md",
+            "document:docs/for-agents/packages/harness-core.md",
+            "document:docs/for-agents/packages/harness-tests.md",
             "document:docs/INVENTARIO.md",
             "document:docs/LOOP.md",
             "document:docs/PRD-0.4.0.md"
@@ -53091,6 +55145,16 @@
             {
               "kind": "mentions",
               "id": "document:CONTRIBUTING.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-core.md",
+              "confidence": "observed"
+            },
+            {
+              "kind": "mentions",
+              "id": "document:docs/for-agents/packages/harness-tests.md",
               "confidence": "observed"
             },
             {
@@ -53137,14 +55201,21 @@
           "aliases": "harness-docs @agentskit/harness-docs package"
         },
         "graph": {
-          "pagerank": 0,
-          "inboundLinks": 1,
-          "coveredBy": [],
+          "pagerank": 0.028797,
+          "inboundLinks": 2,
+          "coveredBy": [
+            "document:docs/for-agents/packages/harness-docs.md"
+          ],
           "mentionedBy": [
             "document:docs/for-agents/packages/harness-site.md"
           ],
           "packageId": "package:@agentskit/harness-docs",
           "inbound": [
+            {
+              "kind": "covers",
+              "id": "document:docs/for-agents/packages/harness-docs.md",
+              "confidence": "declared"
+            },
             {
               "kind": "mentions",
               "id": "document:docs/for-agents/packages/harness-site.md",

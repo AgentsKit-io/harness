@@ -55,6 +55,115 @@
           "checks": [
             "node scripts/verify-ecosystem-public-outputs.mjs"
           ]
+        },
+        "harness-core": {
+          "path": "src",
+          "purpose": "The @agentskit/harness CLI, loop, verification kernel and adapters.",
+          "agentDoc": "docs/for-agents/packages/harness-core.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm typecheck",
+            "pnpm test"
+          ]
+        },
+        "harness-scripts": {
+          "path": "scripts",
+          "purpose": "Repository generators, verifiers and node --test suites run by the CI.",
+          "agentDoc": "docs/for-agents/packages/harness-scripts.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm test:docs-artifacts"
+          ]
+        },
+        "harness-tests": {
+          "path": "test",
+          "purpose": "Vitest suites, fixtures and helpers for the @agentskit/harness package.",
+          "agentDoc": "docs/for-agents/packages/harness-tests.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm test"
+          ]
+        },
+        "harness-examples": {
+          "path": "examples",
+          "purpose": "Runnable loop configs and minimum-profile samples.",
+          "agentDoc": "docs/for-agents/packages/harness-examples.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "node scripts/verify-harness-examples.mjs"
+          ]
+        },
+        "harness-skills": {
+          "path": "skills",
+          "purpose": "Agent skills shipped with the harness (loop skill).",
+          "agentDoc": "docs/for-agents/packages/harness-skills.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm test:loop"
+          ]
+        },
+        "harness-experimental": {
+          "path": "experimental",
+          "purpose": "Experimental cycle, discovery and pilot code kept outside the stable API.",
+          "agentDoc": "docs/for-agents/packages/harness-experimental.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm typecheck"
+          ]
+        },
+        "harness-evals": {
+          "path": "evals",
+          "purpose": "Eval manifest used to score loop behavior.",
+          "agentDoc": "docs/for-agents/packages/harness-evals.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm test:eval-battery"
+          ]
+        },
+        "harness-benchmarks": {
+          "path": "benchmarks",
+          "purpose": "Recorded benchmark baselines and eval results.",
+          "agentDoc": "docs/for-agents/packages/harness-benchmarks.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm test"
+          ]
+        },
+        "harness-release": {
+          "path": "release",
+          "purpose": "Release manifest, notes and qualification evidence.",
+          "agentDoc": "docs/for-agents/packages/harness-release.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "node scripts/verify-release-evidence.mjs"
+          ]
+        },
+        "harness-compatibility": {
+          "path": "compatibility",
+          "purpose": "Compatibility manifest, report and migration/rollback notes.",
+          "agentDoc": "docs/for-agents/packages/harness-compatibility.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm test:compatibility"
+          ]
+        },
+        "harness-capabilities": {
+          "path": "capabilities",
+          "purpose": "Generated public-surface capability manifest.",
+          "agentDoc": "docs/for-agents/packages/harness-capabilities.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm test:capabilities"
+          ]
+        },
+        "harness-docs": {
+          "path": "docs",
+          "purpose": "Repository design docs, ADRs, stability records and the agent handoffs.",
+          "agentDoc": "docs/for-agents/packages/harness-docs.md",
+          "humanDoc": "https://harness.agentskit.io/docs",
+          "checks": [
+            "pnpm docs:generate --check"
+          ]
         }
       },
       "intents": [
