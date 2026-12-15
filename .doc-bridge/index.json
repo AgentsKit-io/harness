@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentHash": "95aa8e87d33fe3034656c254d5cff85a23ebb4c5e5ba54048e41c8fd41ba7e14",
+  "contentHash": "05cdbda6f8b33e3b5f4aa67c8b47c6806ab13bd52799c36645bc4b73c265745b",
   "contentHashAlgo": "sha256-semantic-v1",
-  "generatedAt": "2026-11-17T13:01:47.118Z",
+  "generatedAt": "2026-12-15T18:13:32.693Z",
   "project": {
     "name": "AgentsKit Harness",
     "root": "."
@@ -280,6 +280,18 @@
         "unclassified"
       ],
       "contentHash": "e6650fca0293da0d4e4a3b62e2b506e1ab5f5af475e63831fb2893cb37c3778e"
+    },
+    {
+      "id": "document:.claude/rules/security.md",
+      "type": "document",
+      "title": "Security rules",
+      "path": ".claude/rules/security.md",
+      "description": "No secrets, tokens or credentials in logs, errors, fixtures or commit messages.",
+      "tags": [
+        "document",
+        "project"
+      ],
+      "contentHash": "2ba35c3cc95344ff4c804adc65b087d9b52825334704048f3dc3d7472e5e5d8e"
     },
     {
       "id": "document:.claude/rules/seguranca.md",
@@ -7317,7 +7329,7 @@
         "ts",
         "src"
       ],
-      "contentHash": "262a5f47f4b50abd662b94a11a73af8452bd0ce10187ca064ec81dbc7e3fffd2"
+      "contentHash": "9b25dcee384663be74d3b0263164dda41806e4dfe0fb70787af2d6511f6e3001"
     },
     {
       "id": "module:src/ui/app/src/lib/actions.tsx",
@@ -10780,8 +10792,8 @@
     }
   },
   "inputs": {
-    "hash": "98fbb024fc6fe99f44629f91aad3562a5084452d57f7c07e645d707806ebe948",
-    "fileCount": 666,
+    "hash": "d1ad3380af73f831010b33361900ed52071d903e8d962e0f40c8e66781e7bad9",
+    "fileCount": 667,
     "projectionVersion": 2
   },
   "retrieval": {
@@ -10803,9 +10815,9 @@
   "projection": {
     "type": "retrieval-index",
     "schemaVersion": 1,
-    "contentHash": "ab7b9e3edb35fc7a018f3e3826b612c222c44a7df01ab1573b8137e61d61cfd8",
+    "contentHash": "716eb7378b6fb3bc56ca5183f7c78655044a67480e1839146be26e53f7e8dcdb",
     "contentHashAlgo": "sha256-semantic-v1",
-    "snapshotHash": "8266d92a385669c7c638d280f2e8a96e33ce6d9f4da6f970365610025c73ec89",
+    "snapshotHash": "49974990ab4d3335dd9fbde4938a1f25ad01046bb6891b2e2e17c0d893608bfa",
     "overlayHash": "f99666ff9119084dd25c2974ae64eb6935ec2aa785ff5ad478fb9d541f7a5e94",
     "configurationHash": "9d991c87366c55866fb598cfa41b6312c6be8636b05097dbf856448e5315df19",
     "lexiconVersion": 1,
@@ -10825,7 +10837,7 @@
     },
     "lexical": {
       "version": 1,
-      "documentCount": 653,
+      "documentCount": 654,
       "fieldNames": [
         "aliases",
         "body",
@@ -10836,13 +10848,13 @@
         "title"
       ],
       "averageFieldLength": {
-        "aliases": 3.0949464012251147,
-        "body": 48.03215926493109,
-        "headings": 3.908116385911179,
-        "path": 6.027565084226646,
-        "summary": 3.30781010719755,
-        "symbols": 12.90199081163859,
-        "title": 4.003062787136294
+        "aliases": 3.0932721712538225,
+        "body": 48.00152905198777,
+        "headings": 3.90519877675841,
+        "path": 6.025993883792049,
+        "summary": 3.314984709480122,
+        "symbols": 12.882262996941895,
+        "title": 4
       }
     },
     "entries": [
@@ -12018,6 +12030,39 @@
           ]
         },
         "contentHash": "e6650fca0293da0d4e4a3b62e2b506e1ab5f5af475e63831fb2893cb37c3778e",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:.claude/rules/security.md",
+        "kind": "document",
+        "path": ".claude/rules/security.md",
+        "title": "Security rules",
+        "summary": "No secrets, tokens or credentials in logs, errors, fixtures or commit messages.",
+        "audience": "human",
+        "aliases": [],
+        "tags": [
+          "document",
+          "project"
+        ],
+        "fields": {
+          "title": "Security rules",
+          "headings": "Security rules",
+          "path": ".claude/rules/security.md",
+          "symbols": "",
+          "summary": "No secrets, tokens or credentials in logs, errors, fixtures or commit messages.",
+          "body": "Security rules - No secrets, tokens or credentials in logs, errors, fixtures or commit messages. - Redact env values before printing; log names, not values. - Never expose broad credentials or approve your own output. - This repo is public: no content from private repositories.",
+          "aliases": "document project"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "2ba35c3cc95344ff4c804adc65b087d9b52825334704048f3dc3d7472e5e5d8e",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -44787,7 +44832,7 @@
           "inbound": [],
           "outbound": []
         },
-        "contentHash": "262a5f47f4b50abd662b94a11a73af8452bd0ce10187ca064ec81dbc7e3fffd2",
+        "contentHash": "9b25dcee384663be74d3b0263164dda41806e4dfe0fb70787af2d6511f6e3001",
         "provenance": "observed",
         "confidence": "observed"
       },
