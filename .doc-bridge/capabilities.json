@@ -7,7 +7,7 @@
     "name": "AgentsKit Harness",
     "root": "."
   },
-  "contentHash": "4b478397e9f80ae77e07b543b5c5f14c5440d2d41ff85cb6c1de152e0e64622c",
+  "contentHash": "dac584109762f0f780ca5cc745e44e90a11d564d6cb223db570c1a4f39480c27",
   "artifacts": {
     "index": ".doc-bridge/index.json",
     "llmsTxt": ".doc-bridge/llms.txt"
