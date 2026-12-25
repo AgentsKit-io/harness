@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentHash": "dac584109762f0f780ca5cc745e44e90a11d564d6cb223db570c1a4f39480c27",
+  "contentHash": "f81d4e126ca1491d23671b8c9e5fc13e3a881b00c0c034d0bde0547d51933daa",
   "contentHashAlgo": "sha256-semantic-v1",
-  "generatedAt": "2026-12-15T19:02:14.327Z",
+  "generatedAt": "2026-12-25T00:27:31.479Z",
   "project": {
     "name": "AgentsKit Harness",
     "root": "."
@@ -315,7 +315,7 @@
         "document",
         "unclassified"
       ],
-      "contentHash": "6af44f3799ed98386b95088066590d1d8dc46f347476a5e84234cedb33d6660c"
+      "contentHash": "b913f916c4ecb93006bde3f2152af277f26c50ed15364b5d9b03ad3215aba5eb"
     },
     {
       "id": "document:.github/pull_request_template.md",
@@ -10804,7 +10804,7 @@
     }
   },
   "inputs": {
-    "hash": "94ef44543d2b8921aff812c5e9bbecc82b614182903880776fd95154f5b37573",
+    "hash": "4b0f2348c97f1a65169d2cc4cb571d3b1add5b311f4f70b7777073df4e1595ee",
     "fileCount": 668,
     "projectionVersion": 2
   },
@@ -10827,9 +10827,9 @@
   "projection": {
     "type": "retrieval-index",
     "schemaVersion": 1,
-    "contentHash": "f48cb57b9f1f308c0484e15039bb65922783543c100d9a12dce2c95f0d7a5179",
+    "contentHash": "2c8952f948bf4ee377c166d2f06a25ac45a55d8a77fae1752f98908e0e92b0a7",
     "contentHashAlgo": "sha256-semantic-v1",
-    "snapshotHash": "9591a792cd6c1d3a9a2c68e903e8e969c4d2215fb1aacccc9e78d6b1c8a22c5e",
+    "snapshotHash": "c666a324d65c0a6b8a4a66b15ceacb374e28c1ee33eeb3028e7e5d8abb6a6921",
     "overlayHash": "f99666ff9119084dd25c2974ae64eb6935ec2aa785ff5ad478fb9d541f7a5e94",
     "configurationHash": "9d991c87366c55866fb598cfa41b6312c6be8636b05097dbf856448e5315df19",
     "lexiconVersion": 1,
@@ -10861,7 +10861,7 @@
       ],
       "averageFieldLength": {
         "aliases": 3.0916030534351147,
-        "body": 47.966412213740455,
+        "body": 47.96793893129771,
         "headings": 3.899236641221374,
         "path": 6.022900763358779,
         "summary": 3.3282442748091605,
@@ -12133,7 +12133,7 @@
           "path": ".github/factory-playbook.md",
           "symbols": "",
           "summary": "Pacote @agentskit/harness (TypeScript, ESM, pnpm). Repo público: nada de conteúdo de repos privados.",
-          "body": "Playbook da fábrica — AgentsKit-io/harness Pacote @agentskit/harness (TypeScript, ESM, pnpm). Repo público : nada de conteúdo de repos privados. 1. Instalar - Node = 22 (CI usa 22; engine-strict=true ), pnpm 10.34.7 ( packageManager no package.json). - pnpm install --frozen-lockfile (igual ao CI). - Lockfile desatualizado: rode pnpm install (sem --frozen-lockfile ) e commite pnpm-lock.yaml junto. Não edite à mão. - Variáveis: nenhuma é necessária para instalar, testar ou buildar. AK HARNESS CLI INTROSPECT=1 só é usada pelos geradores de docs. 2. Rodar localmente - Não há serviço nem banco. CLI: pnpm build && node dist/cli.js --help (bins ak-harness / ak-verify ). - UI: pnpm ui:dev (vite). Site de docs: pnpm docs:dev . - Diagnóstico: node dist/cli.js doctor --json (após build). 3. Verificação rápida (diff pequeno) - pnpm typecheck (cross-platform check + tsc do pacote + tsc da UI). - Um teste só: pnpm vitest run test/<arquivo .test.ts (ou -t \"<nome \" ). - Scripts node --test ficam em scripts/ .test.mjs ( pnpm test:docs-artifacts ), fora do vitest. - Não há lint/prettier: typecheck é o lint. Não rode o contrato inteiro ( ak-verify run ... ) a cada edição. - Mexeu em CLI/schema/eventos/README/docs? Faça também a seção 5 (docs gerados). 4. Verificação completa (CI: .github/workflows/release-harness.yml , \"Verify harness\") - verify : install, pnpm typecheck , pnpm test:coverage , pnpm build , pnpm check:public-api , pnpm pack --pack-destination /tmp/agentskit-harness-pack , depois node dist/cli.js plan approved --by human start run --config .ak-harness/verification.json --json (contrato do próprio repo). Lento: coverage e o run . - docs (nome do check: \"Docs (generated reference + site)\"): docs:bridge:config:check , ak-docs validate-config , verify-ecosystem-public-outputs.mjs , ak-docs gate run index-freshness , docs:bridge:gate , docs:bridge:conformance , pnpm build , docs:generate --check , test:capabilities , verify-release-evidence.mjs , verify-json-boundaries.mjs , docs:build (build Next, o mais lento), test:docs-artifacts . É o job que mais fica vermelho. - loop-cross-platform (ubuntu/macos/windows): typecheck, subconjunto de test/loop .test.ts , build, loop validate . Windows/macOS são lentos e sensíveis a timing (git/worktrees). - publish : só em push na main; depende dos três acima. Não mexa em release-harness.yml (o nome do arquivo é usado pelo npm Trusted Publishing). - .github/factory.json verify = subconjunto rápido e determinístico do CI (sem docs:build e sem a matriz). 5. Regras que mais derrubam PR - Docs gerados : mudou src/cli.ts , schema de config ou vocabulário de eventos → pnpm build && pnpm docs:generate e commite o resultado (CI roda docs:generate --check ). - Manifesto de capabilities : mudou superfície pública → node scripts/generate-capability-manifest.mjs --write capabilities/public-surface.json (CI roda pnpm test:capabilities ). - Índice Doc Bridge : mudou README, apps/docs/content/docs/ ou qualquer .md / .json rastreado (inclusive este playbook e factory.json ) → pnpm docs:bridge:index e commite .doc-bridge/ ; confira com pnpm exec ak-docs gate run index-freshness . Config: pnpm docs:bridge:config se scripts/generate-doc-bridge-config.mjs mudou. - API pública : mudança intencional em src/index.ts → pnpm check:public-api:update e commite docs/stability/public-api-v1.json . - Cobertura ( vitest.config.ts ): piso 89% stmts / 79% branches / 88% funcs / 93% lines em src/ ; todo código novo precisa de teste. - Commits : Angular Conventional ( feat fix docs refactor test build ci perf chore revert(scope): ... ), curtos. - Changelog : não edite CHANGELOG.md nem a versão; crie changelog.d/<ticket .md (1ª linha fix: ... / feat: ... ). - Arquivos TS pequenos e por capacidade (AGENTS.md); sem dependência direta de Linear/GitHub/provedor no kernel ( scripts/verify-dependency-directions.mjs ). 6. Arquivos de registro compartilhados - changelog.d/ : um arquivo por ticket ( <n .md ) — nunca conflita; é a única forma d",
+          "body": "Playbook da fábrica — AgentsKit-io/harness Pacote @agentskit/harness (TypeScript, ESM, pnpm). Repo público : nada de conteúdo de repos privados. 1. Instalar - Node = 22 (CI usa 22; engine-strict=true ), pnpm 10.34.10 ( packageManager no package.json). - pnpm install --frozen-lockfile (igual ao CI). - Lockfile desatualizado: rode pnpm install (sem --frozen-lockfile ) e commite pnpm-lock.yaml junto. Não edite à mão. - Variáveis: nenhuma é necessária para instalar, testar ou buildar. AK HARNESS CLI INTROSPECT=1 só é usada pelos geradores de docs. 2. Rodar localmente - Não há serviço nem banco. CLI: pnpm build && node dist/cli.js --help (bins ak-harness / ak-verify ). - UI: pnpm ui:dev (vite). Site de docs: pnpm docs:dev . - Diagnóstico: node dist/cli.js doctor --json (após build). 3. Verificação rápida (diff pequeno) - pnpm typecheck (cross-platform check + tsc do pacote + tsc da UI). - Um teste só: pnpm vitest run test/<arquivo .test.ts (ou -t \"<nome \" ). - Scripts node --test ficam em scripts/ .test.mjs ( pnpm test:docs-artifacts ), fora do vitest. - Não há lint/prettier: typecheck é o lint. Não rode o contrato inteiro ( ak-verify run ... ) a cada edição. - Mexeu em CLI/schema/eventos/README/docs? Faça também a seção 5 (docs gerados). 4. Verificação completa (CI: .github/workflows/release-harness.yml , \"Verify harness\") - verify : install, pnpm typecheck , pnpm test:coverage , pnpm build , pnpm check:public-api , pnpm pack --pack-destination /tmp/agentskit-harness-pack , depois node dist/cli.js plan approved --by human start run --config .ak-harness/verification.json --json (contrato do próprio repo). Lento: coverage e o run . - docs (nome do check: \"Docs (generated reference + site)\"): docs:bridge:config:check , ak-docs validate-config , verify-ecosystem-public-outputs.mjs , ak-docs gate run index-freshness , docs:bridge:gate , docs:bridge:conformance , pnpm build , docs:generate --check , test:capabilities , verify-release-evidence.mjs , verify-json-boundaries.mjs , docs:build (build Next, o mais lento), test:docs-artifacts . É o job que mais fica vermelho. - loop-cross-platform (ubuntu/macos/windows): typecheck, subconjunto de test/loop .test.ts , build, loop validate . Windows/macOS são lentos e sensíveis a timing (git/worktrees). - publish : só em push na main; depende dos três acima. Não mexa em release-harness.yml (o nome do arquivo é usado pelo npm Trusted Publishing). - .github/factory.json verify = subconjunto rápido e determinístico do CI (sem docs:build e sem a matriz). 5. Regras que mais derrubam PR - Docs gerados : mudou src/cli.ts , schema de config ou vocabulário de eventos → pnpm build && pnpm docs:generate e commite o resultado (CI roda docs:generate --check ). - Manifesto de capabilities : mudou superfície pública → node scripts/generate-capability-manifest.mjs --write capabilities/public-surface.json (CI roda pnpm test:capabilities ). - Índice Doc Bridge : mudou README, apps/docs/content/docs/ ou qualquer .md / .json rastreado (inclusive este playbook e factory.json ) → pnpm docs:bridge:index e commite .doc-bridge/ ; confira com pnpm exec ak-docs gate run index-freshness . Config: pnpm docs:bridge:config se scripts/generate-doc-bridge-config.mjs mudou. - API pública : mudança intencional em src/index.ts → pnpm check:public-api:update e commite docs/stability/public-api-v1.json . - Cobertura ( vitest.config.ts ): piso 89% stmts / 79% branches / 88% funcs / 93% lines em src/ ; todo código novo precisa de teste. - Commits : Angular Conventional ( feat fix docs refactor test build ci perf chore revert(scope): ... ), curtos. - Changelog : não edite CHANGELOG.md nem a versão; crie changelog.d/<ticket .md (1ª linha fix: ... / feat: ... ). - Arquivos TS pequenos e por capacidade (AGENTS.md); sem dependência direta de Linear/GitHub/provedor no kernel ( scripts/verify-dependency-directions.mjs ). 6. Arquivos de registro compartilhados - changelog.d/ : um arquivo por ticket ( <n .md ) — nunca conflita; é a única forma ",
           "aliases": "document unclassified"
         },
         "graph": {
@@ -12190,7 +12190,7 @@
             }
           ]
         },
-        "contentHash": "6af44f3799ed98386b95088066590d1d8dc46f347476a5e84234cedb33d6660c",
+        "contentHash": "b913f916c4ecb93006bde3f2152af277f26c50ed15364b5d9b03ad3215aba5eb",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -55423,7 +55423,7 @@
           ],
           "outbound": []
         },
-        "contentHash": "b371fe3024930b7cba01c1b7e9373c351619583cdc867a73534252006200d38c",
+        "contentHash": "93019c0528e4635535e657b9a6e1ac3a72fa3fc196902f5a7c19459d53d3fc8d",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -55472,7 +55472,7 @@
           ],
           "outbound": []
         },
-        "contentHash": "052824f0609ddd79fe0c9f62e675c4a4b8dc2c40e6596818f0d397429163e3a4",
+        "contentHash": "249e1a63038a0398ddeaeb0a1feac0887b176911c592f51ce209e82bcd58b37a",
         "provenance": "observed",
         "confidence": "observed"
       },
