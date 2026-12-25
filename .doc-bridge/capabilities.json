@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "type": "doc-bridge-capabilities",
   "package": "@agentskit/doc-bridge",
-  "version": "2.4.2",
+  "version": "2.6.0",
   "project": {
     "name": "AgentsKit Harness",
     "root": "."
   },
-  "contentHash": "dac584109762f0f780ca5cc745e44e90a11d564d6cb223db570c1a4f39480c27",
+  "contentHash": "33923fc67f52b5d7b56f159c675fd2b2644ba293081a44a9ed2c50509f8c37e9",
   "artifacts": {
     "index": ".doc-bridge/index.json",
     "llmsTxt": ".doc-bridge/llms.txt"

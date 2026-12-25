@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentHash": "dac584109762f0f780ca5cc745e44e90a11d564d6cb223db570c1a4f39480c27",
+  "contentHash": "33923fc67f52b5d7b56f159c675fd2b2644ba293081a44a9ed2c50509f8c37e9",
   "contentHashAlgo": "sha256-semantic-v1",
-  "generatedAt": "2026-12-15T19:02:14.327Z",
+  "generatedAt": "2026-12-25T00:40:03.823Z",
   "project": {
     "name": "AgentsKit Harness",
     "root": "."
@@ -315,7 +315,7 @@
         "document",
         "unclassified"
       ],
-      "contentHash": "6af44f3799ed98386b95088066590d1d8dc46f347476a5e84234cedb33d6660c"
+      "contentHash": "b913f916c4ecb93006bde3f2152af277f26c50ed15364b5d9b03ad3215aba5eb"
     },
     {
       "id": "document:.github/pull_request_template.md",
@@ -472,6 +472,18 @@
         "project"
       ],
       "contentHash": "24d1fbbb9a962672714c22fcc0e0434853b06ac033effd11be343210a21d865c"
+    },
+    {
+      "id": "document:changelog.d/dep-update-2026-12.md",
+      "type": "document",
+      "title": "dep-update-2026-12.md",
+      "path": "changelog.d/dep-update-2026-12.md",
+      "description": "chore(deps): update dependencies (ink 8, cross-platform 1.x, security overrides for cross-spawn, es-toolkit, dompurify, ws, semver)",
+      "tags": [
+        "document",
+        "project"
+      ],
+      "contentHash": "1e73900f432c797ec6a6860eddf1a4f5397281d79a85e7c61759ff211d38475d"
     },
     {
       "id": "document:CHANGELOG.md",
@@ -10804,8 +10816,8 @@
     }
   },
   "inputs": {
-    "hash": "94ef44543d2b8921aff812c5e9bbecc82b614182903880776fd95154f5b37573",
-    "fileCount": 668,
+    "hash": "7e45ec80a7982ae83fb4a4d313ee1a047425b26484ebbdc5bda4d3b8e0c840a9",
+    "fileCount": 669,
     "projectionVersion": 2
   },
   "retrieval": {
@@ -10827,9 +10839,9 @@
   "projection": {
     "type": "retrieval-index",
     "schemaVersion": 1,
-    "contentHash": "f48cb57b9f1f308c0484e15039bb65922783543c100d9a12dce2c95f0d7a5179",
+    "contentHash": "7f7bdf5d077d63e3cb47474576d3e3a3a5efd7f2be73bbb73815b4d0b4155320",
     "contentHashAlgo": "sha256-semantic-v1",
-    "snapshotHash": "9591a792cd6c1d3a9a2c68e903e8e969c4d2215fb1aacccc9e78d6b1c8a22c5e",
+    "snapshotHash": "4036165dc09d5a7fc5a4fcaf7a994d6575ecdd6bbe1da58f6b27b170a90713fe",
     "overlayHash": "f99666ff9119084dd25c2974ae64eb6935ec2aa785ff5ad478fb9d541f7a5e94",
     "configurationHash": "9d991c87366c55866fb598cfa41b6312c6be8636b05097dbf856448e5315df19",
     "lexiconVersion": 1,
@@ -10849,7 +10861,7 @@
     },
     "lexical": {
       "version": 1,
-      "documentCount": 655,
+      "documentCount": 656,
       "fieldNames": [
         "aliases",
         "body",
@@ -10860,13 +10872,13 @@
         "title"
       ],
       "averageFieldLength": {
-        "aliases": 3.0916030534351147,
-        "body": 47.966412213740455,
-        "headings": 3.899236641221374,
-        "path": 6.022900763358779,
-        "summary": 3.3282442748091605,
-        "symbols": 12.86259541984733,
-        "title": 3.996946564885496
+        "aliases": 3.089939024390244,
+        "body": 47.923780487804876,
+        "headings": 3.893292682926829,
+        "path": 6.024390243902439,
+        "summary": 3.3521341463414633,
+        "symbols": 12.84298780487805,
+        "title": 4
       }
     },
     "entries": [
@@ -12133,7 +12145,7 @@
           "path": ".github/factory-playbook.md",
           "symbols": "",
           "summary": "Pacote @agentskit/harness (TypeScript, ESM, pnpm). Repo público: nada de conteúdo de repos privados.",
-          "body": "Playbook da fábrica — AgentsKit-io/harness Pacote @agentskit/harness (TypeScript, ESM, pnpm). Repo público : nada de conteúdo de repos privados. 1. Instalar - Node = 22 (CI usa 22; engine-strict=true ), pnpm 10.34.7 ( packageManager no package.json). - pnpm install --frozen-lockfile (igual ao CI). - Lockfile desatualizado: rode pnpm install (sem --frozen-lockfile ) e commite pnpm-lock.yaml junto. Não edite à mão. - Variáveis: nenhuma é necessária para instalar, testar ou buildar. AK HARNESS CLI INTROSPECT=1 só é usada pelos geradores de docs. 2. Rodar localmente - Não há serviço nem banco. CLI: pnpm build && node dist/cli.js --help (bins ak-harness / ak-verify ). - UI: pnpm ui:dev (vite). Site de docs: pnpm docs:dev . - Diagnóstico: node dist/cli.js doctor --json (após build). 3. Verificação rápida (diff pequeno) - pnpm typecheck (cross-platform check + tsc do pacote + tsc da UI). - Um teste só: pnpm vitest run test/<arquivo .test.ts (ou -t \"<nome \" ). - Scripts node --test ficam em scripts/ .test.mjs ( pnpm test:docs-artifacts ), fora do vitest. - Não há lint/prettier: typecheck é o lint. Não rode o contrato inteiro ( ak-verify run ... ) a cada edição. - Mexeu em CLI/schema/eventos/README/docs? Faça também a seção 5 (docs gerados). 4. Verificação completa (CI: .github/workflows/release-harness.yml , \"Verify harness\") - verify : install, pnpm typecheck , pnpm test:coverage , pnpm build , pnpm check:public-api , pnpm pack --pack-destination /tmp/agentskit-harness-pack , depois node dist/cli.js plan approved --by human start run --config .ak-harness/verification.json --json (contrato do próprio repo). Lento: coverage e o run . - docs (nome do check: \"Docs (generated reference + site)\"): docs:bridge:config:check , ak-docs validate-config , verify-ecosystem-public-outputs.mjs , ak-docs gate run index-freshness , docs:bridge:gate , docs:bridge:conformance , pnpm build , docs:generate --check , test:capabilities , verify-release-evidence.mjs , verify-json-boundaries.mjs , docs:build (build Next, o mais lento), test:docs-artifacts . É o job que mais fica vermelho. - loop-cross-platform (ubuntu/macos/windows): typecheck, subconjunto de test/loop .test.ts , build, loop validate . Windows/macOS são lentos e sensíveis a timing (git/worktrees). - publish : só em push na main; depende dos três acima. Não mexa em release-harness.yml (o nome do arquivo é usado pelo npm Trusted Publishing). - .github/factory.json verify = subconjunto rápido e determinístico do CI (sem docs:build e sem a matriz). 5. Regras que mais derrubam PR - Docs gerados : mudou src/cli.ts , schema de config ou vocabulário de eventos → pnpm build && pnpm docs:generate e commite o resultado (CI roda docs:generate --check ). - Manifesto de capabilities : mudou superfície pública → node scripts/generate-capability-manifest.mjs --write capabilities/public-surface.json (CI roda pnpm test:capabilities ). - Índice Doc Bridge : mudou README, apps/docs/content/docs/ ou qualquer .md / .json rastreado (inclusive este playbook e factory.json ) → pnpm docs:bridge:index e commite .doc-bridge/ ; confira com pnpm exec ak-docs gate run index-freshness . Config: pnpm docs:bridge:config se scripts/generate-doc-bridge-config.mjs mudou. - API pública : mudança intencional em src/index.ts → pnpm check:public-api:update e commite docs/stability/public-api-v1.json . - Cobertura ( vitest.config.ts ): piso 89% stmts / 79% branches / 88% funcs / 93% lines em src/ ; todo código novo precisa de teste. - Commits : Angular Conventional ( feat fix docs refactor test build ci perf chore revert(scope): ... ), curtos. - Changelog : não edite CHANGELOG.md nem a versão; crie changelog.d/<ticket .md (1ª linha fix: ... / feat: ... ). - Arquivos TS pequenos e por capacidade (AGENTS.md); sem dependência direta de Linear/GitHub/provedor no kernel ( scripts/verify-dependency-directions.mjs ). 6. Arquivos de registro compartilhados - changelog.d/ : um arquivo por ticket ( <n .md ) — nunca conflita; é a única forma d",
+          "body": "Playbook da fábrica — AgentsKit-io/harness Pacote @agentskit/harness (TypeScript, ESM, pnpm). Repo público : nada de conteúdo de repos privados. 1. Instalar - Node = 22 (CI usa 22; engine-strict=true ), pnpm 10.34.10 ( packageManager no package.json). - pnpm install --frozen-lockfile (igual ao CI). - Lockfile desatualizado: rode pnpm install (sem --frozen-lockfile ) e commite pnpm-lock.yaml junto. Não edite à mão. - Variáveis: nenhuma é necessária para instalar, testar ou buildar. AK HARNESS CLI INTROSPECT=1 só é usada pelos geradores de docs. 2. Rodar localmente - Não há serviço nem banco. CLI: pnpm build && node dist/cli.js --help (bins ak-harness / ak-verify ). - UI: pnpm ui:dev (vite). Site de docs: pnpm docs:dev . - Diagnóstico: node dist/cli.js doctor --json (após build). 3. Verificação rápida (diff pequeno) - pnpm typecheck (cross-platform check + tsc do pacote + tsc da UI). - Um teste só: pnpm vitest run test/<arquivo .test.ts (ou -t \"<nome \" ). - Scripts node --test ficam em scripts/ .test.mjs ( pnpm test:docs-artifacts ), fora do vitest. - Não há lint/prettier: typecheck é o lint. Não rode o contrato inteiro ( ak-verify run ... ) a cada edição. - Mexeu em CLI/schema/eventos/README/docs? Faça também a seção 5 (docs gerados). 4. Verificação completa (CI: .github/workflows/release-harness.yml , \"Verify harness\") - verify : install, pnpm typecheck , pnpm test:coverage , pnpm build , pnpm check:public-api , pnpm pack --pack-destination /tmp/agentskit-harness-pack , depois node dist/cli.js plan approved --by human start run --config .ak-harness/verification.json --json (contrato do próprio repo). Lento: coverage e o run . - docs (nome do check: \"Docs (generated reference + site)\"): docs:bridge:config:check , ak-docs validate-config , verify-ecosystem-public-outputs.mjs , ak-docs gate run index-freshness , docs:bridge:gate , docs:bridge:conformance , pnpm build , docs:generate --check , test:capabilities , verify-release-evidence.mjs , verify-json-boundaries.mjs , docs:build (build Next, o mais lento), test:docs-artifacts . É o job que mais fica vermelho. - loop-cross-platform (ubuntu/macos/windows): typecheck, subconjunto de test/loop .test.ts , build, loop validate . Windows/macOS são lentos e sensíveis a timing (git/worktrees). - publish : só em push na main; depende dos três acima. Não mexa em release-harness.yml (o nome do arquivo é usado pelo npm Trusted Publishing). - .github/factory.json verify = subconjunto rápido e determinístico do CI (sem docs:build e sem a matriz). 5. Regras que mais derrubam PR - Docs gerados : mudou src/cli.ts , schema de config ou vocabulário de eventos → pnpm build && pnpm docs:generate e commite o resultado (CI roda docs:generate --check ). - Manifesto de capabilities : mudou superfície pública → node scripts/generate-capability-manifest.mjs --write capabilities/public-surface.json (CI roda pnpm test:capabilities ). - Índice Doc Bridge : mudou README, apps/docs/content/docs/ ou qualquer .md / .json rastreado (inclusive este playbook e factory.json ) → pnpm docs:bridge:index e commite .doc-bridge/ ; confira com pnpm exec ak-docs gate run index-freshness . Config: pnpm docs:bridge:config se scripts/generate-doc-bridge-config.mjs mudou. - API pública : mudança intencional em src/index.ts → pnpm check:public-api:update e commite docs/stability/public-api-v1.json . - Cobertura ( vitest.config.ts ): piso 89% stmts / 79% branches / 88% funcs / 93% lines em src/ ; todo código novo precisa de teste. - Commits : Angular Conventional ( feat fix docs refactor test build ci perf chore revert(scope): ... ), curtos. - Changelog : não edite CHANGELOG.md nem a versão; crie changelog.d/<ticket .md (1ª linha fix: ... / feat: ... ). - Arquivos TS pequenos e por capacidade (AGENTS.md); sem dependência direta de Linear/GitHub/provedor no kernel ( scripts/verify-dependency-directions.mjs ). 6. Arquivos de registro compartilhados - changelog.d/ : um arquivo por ticket ( <n .md ) — nunca conflita; é a única forma ",
           "aliases": "document unclassified"
         },
         "graph": {
@@ -12190,7 +12202,7 @@
             }
           ]
         },
-        "contentHash": "6af44f3799ed98386b95088066590d1d8dc46f347476a5e84234cedb33d6660c",
+        "contentHash": "b913f916c4ecb93006bde3f2152af277f26c50ed15364b5d9b03ad3215aba5eb",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -14233,6 +14245,39 @@
           "outbound": []
         },
         "contentHash": "24d1fbbb9a962672714c22fcc0e0434853b06ac033effd11be343210a21d865c",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "document:changelog.d/dep-update-2026-12.md",
+        "kind": "document",
+        "path": "changelog.d/dep-update-2026-12.md",
+        "title": "dep-update-2026-12.md",
+        "summary": "chore(deps): update dependencies (ink 8, cross-platform 1.x, security overrides for cross-spawn, es-toolkit, dompurify, ws, semver)",
+        "audience": "human",
+        "aliases": [],
+        "tags": [
+          "document",
+          "project"
+        ],
+        "fields": {
+          "title": "dep-update-2026-12.md",
+          "headings": "",
+          "path": "changelog.d/dep-update-2026-12.md",
+          "symbols": "",
+          "summary": "chore(deps): update dependencies (ink 8, cross-platform 1.x, security overrides for cross-spawn, es-toolkit, dompurify, ws, semver)",
+          "body": "chore(deps): update dependencies (ink 8, cross-platform 1.x, security overrides for cross-spawn, es-toolkit, dompurify, ws, semver)",
+          "aliases": "document project"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "1e73900f432c797ec6a6860eddf1a4f5397281d79a85e7c61759ff211d38475d",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -55423,7 +55468,7 @@
           ],
           "outbound": []
         },
-        "contentHash": "b371fe3024930b7cba01c1b7e9373c351619583cdc867a73534252006200d38c",
+        "contentHash": "93019c0528e4635535e657b9a6e1ac3a72fa3fc196902f5a7c19459d53d3fc8d",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -55472,7 +55517,7 @@
           ],
           "outbound": []
         },
-        "contentHash": "052824f0609ddd79fe0c9f62e675c4a4b8dc2c40e6596818f0d397429163e3a4",
+        "contentHash": "249e1a63038a0398ddeaeb0a1feac0887b176911c592f51ce209e82bcd58b37a",
         "provenance": "observed",
         "confidence": "observed"
       },

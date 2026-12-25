@@ -3,7 +3,7 @@
 Pacote `@agentskit/harness` (TypeScript, ESM, pnpm). Repo **público**: nada de conteúdo de repos privados.
 
 ## 1. Instalar
-- Node >= 22 (CI usa 22; `engine-strict=true`), pnpm 10.34.7 (`packageManager` no package.json).
+- Node >= 22 (CI usa 22; `engine-strict=true`), pnpm 10.34.10 (`packageManager` no package.json).
 - `pnpm install --frozen-lockfile` (igual ao CI).
 - Lockfile desatualizado: rode `pnpm install` (sem `--frozen-lockfile`) e commite `pnpm-lock.yaml` junto. Não edite à mão.
 - Variáveis: nenhuma é necessária para instalar, testar ou buildar. `AK_HARNESS_CLI_INTROSPECT=1` só é usada pelos geradores de docs.

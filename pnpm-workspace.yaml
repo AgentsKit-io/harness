@@ -5,3 +5,16 @@ packages:
   - apps/*
 allowBuilds:
   esbuild: true
+
+# Security overrides, one range per major, each to the first patched version of that major.
+# cross-spawn: @agentskit/cross-platform 1.x still resolves 7.0.x without this (GHSA-w3gc-668g-rf8f and others).
+# es-toolkit: ink 8 declares ^1.52.0; the fix is in 1.53.1 (GHSA-mc5p-3gj7-h877).
+# dompurify: mermaid declares ^3.3.3; the fix is in 3.5.0 (docs site only).
+# ws: dev-only copy of ink 7 inside the published @agentskit/harness used by doc-bridge (GHSA covered by 8.23.0).
+# semver: dev-only path through doc-bridge.
+overrides:
+  "cross-spawn@>=7 <7.1.1": "7.1.1"
+  "es-toolkit@>=1.26.0 <1.53.1": "1.53.1"
+  "dompurify@>=3 <3.5.0": "3.5.0"
+  "ws@>=8 <8.23.0": "8.23.0"
+  "semver@>=7 <7.8.6": "7.8.6"
